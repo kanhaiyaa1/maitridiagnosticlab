@@ -132,56 +132,56 @@ Our laboratory is led by experienced and extensively trained pathologists who ar
 		<div class="wpb_wrapper">
 		<ul>
   <li>
-    <a href="https://maitridiagnosticlab.com/services/histopathology">
+    <a href="https://maitridiagnosticlab.in/services/histopathology">
       Histopathology
     </a>
     including sub-specialties such as nephropathology, gastro-hepatopathology, and neuropathology
   </li>
 
   <li>
-    <a href="https://maitridiagnosticlab.com/services/immunohistochemistry">
+    <a href="https://maitridiagnosticlab.in/services/immunohistochemistry">
       Immunohistochemistry
     </a>
     for cancer diagnosis and advanced tissue analysis
   </li>
 
   <li>
-    <a href="https://maitridiagnosticlab.com/services/cytopathology">
+    <a href="https://maitridiagnosticlab.in/services/cytopathology">
       Cytopathology
     </a>
     including FNAC*, fluid cytology, and cervical cytology (PAP smears)
   </li>
 
   <li>
-    <a href="https://maitridiagnosticlab.com/services/hematology">
+    <a href="https://maitridiagnosticlab.in/services/hematology">
       Hematology
     </a>
     including bone marrow examination*
   </li>
 
   <li>
-    <a href="https://maitridiagnosticlab.com/services/clinical-chemistry">
+    <a href="https://maitridiagnosticlab.in/services/clinical-chemistry">
       Clinical chemistry
     </a>
     including LFT, KFT, lipid profile, and related biochemical tests
   </li>
 
   <li>
-    <a href="https://maitridiagnosticlab.com/services/clinical-pathology">
+    <a href="https://maitridiagnosticlab.in/services/clinical-pathology">
       Clinical pathology
     </a>
     including urine, stool, and semen analysis
   </li>
 
   <li>
-    <a href="https://maitridiagnosticlab.com/services/hormones-and-cancer-markers">
+    <a href="https://maitridiagnosticlab.in/services/hormones-and-cancer-markers">
       Hormones and cancer markers
     </a>
     for endocrine and oncology-related diagnostics
   </li>
 
   <li>
-    <a href="https://maitridiagnosticlab.com/services/infectious-disease-serology">
+    <a href="https://maitridiagnosticlab.in/services/infectious-disease-serology">
       Infectious disease serology
     </a>
     for detection of common and emerging infections

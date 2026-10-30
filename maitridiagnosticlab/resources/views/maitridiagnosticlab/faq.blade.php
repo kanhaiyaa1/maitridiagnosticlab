@@ -80,7 +80,7 @@
     </div>
     <div class="vc_toggle_content">
         <p>
-            Yes, Maitri Diagnostic Lab offers <a href="https://maitridiagnosticlab.com/home-sample-collection-haryana">home sample collection services</a> across Ambala for selected <a href="https://maitridiagnosticlab.com/blood-test-ambala-haryana">blood tests</a> and diagnostic investigations.
+            Yes, Maitri Diagnostic Lab offers <a href="https://maitridiagnosticlab.in/home-sample-collection-haryana">home sample collection services</a> across Ambala for selected <a href="https://maitridiagnosticlab.in/blood-test-ambala-haryana">blood tests</a> and diagnostic investigations.
         </p>
     </div>
 </div>
@@ -92,7 +92,7 @@
     </div>
     <div class="vc_toggle_content">
         <p>
-            Most routine <a href="https://maitridiagnosticlab.com/blood-test-ambala-haryana">blood test</a> reports are available on the same day or within 24 hours. Specialized tests may take longer depending on the investigation.
+            Most routine <a href="https://maitridiagnosticlab.in/blood-test-ambala-haryana">blood test</a> reports are available on the same day or within 24 hours. Specialized tests may take longer depending on the investigation.
         </p>
     </div>
 </div>
@@ -104,14 +104,14 @@
     </div>
     <div class="vc_toggle_content">
         <p>
-            Some <a href="https://maitridiagnosticlab.com/blood-test-ambala-haryana">blood tests</a> require fasting, while others do not. Patients are advised to follow their doctor's instructions or <a href="https://maitridiagnosticlab.com/contact-us">contact the lab</a> before sample collection.
+            Some <a href="https://maitridiagnosticlab.in/blood-test-ambala-haryana">blood tests</a> require fasting, while others do not. Patients are advised to follow their doctor's instructions or <a href="https://maitridiagnosticlab.in/contact-us">contact the lab</a> before sample collection.
         </p>
     </div>
 </div>
 
 <div id="1447064341323-f6ee47d8-32bf" class="vc_toggle vc_toggle_default vc_toggle_color_default  vc_toggle_size_md">
 	<div class="vc_toggle_title"><h4>Which is the best diagnostic lab in Ambala?</h4><i class="vc_toggle_icon"></i></div>
-	<div class="vc_toggle_content"><p><a href="https://maitridiagnosticlab.com/diagnostic-lab-ambala-haryana">Maitri Diagnostic</a> is a pathology laboratory in Ambala City, Haryana, India promising not just state-of-the-art equipments but more importantly involvement of very passionate and extensively trained Pathologists duo in every step of lab operations.</p>
+	<div class="vc_toggle_content"><p><a href="https://maitridiagnosticlab.in/diagnostic-lab-ambala-haryana">Maitri Diagnostic</a> is a pathology laboratory in Ambala City, Haryana, India promising not just state-of-the-art equipments but more importantly involvement of very passionate and extensively trained Pathologists duo in every step of lab operations.</p>
 </div>
 </div>
 <div id="1447064412741-3e356338-032d" class="vc_toggle vc_toggle_default vc_toggle_color_default  vc_toggle_size_md">
@@ -130,7 +130,7 @@
 	<div class="vc_toggle_content">
 
     <p>
-      We offer comprehensive services including <a href="https://maitridiagnosticlab.com/services/hematology">Hematology</a>, <a href="https://maitridiagnosticlab.com/services/clinical-chemistry">Clinical Chemistry</a>, <a href="https://maitridiagnosticlab.com/services/histopathology">Histopathology</a>, <a href="https://maitridiagnosticlab.com/services/cytopathology">Cytopathology</a>, <a href="https://maitridiagnosticlab.com/services/immunohistochemistry">Immunohistochemistry</a>, <a href="https://maitridiagnosticlab.com/services/immunofluorescence">Immunofluorescence</a>, <a href="https://maitridiagnosticlab.com/services/hormones-and-cancer-markers">Hormones & Cancer Markers</a>, <a href="https://maitridiagnosticlab.com/services/clinical-pathology">Clinical Pathology</a>, and <a href="https://maitridiagnosticlab.com/services/infectious-disease-serology">Infectious Disease Serology</a>.
+      We offer comprehensive services including <a href="https://maitridiagnosticlab.in/services/hematology">Hematology</a>, <a href="https://maitridiagnosticlab.in/services/clinical-chemistry">Clinical Chemistry</a>, <a href="https://maitridiagnosticlab.in/services/histopathology">Histopathology</a>, <a href="https://maitridiagnosticlab.in/services/cytopathology">Cytopathology</a>, <a href="https://maitridiagnosticlab.in/services/immunohistochemistry">Immunohistochemistry</a>, <a href="https://maitridiagnosticlab.in/services/immunofluorescence">Immunofluorescence</a>, <a href="https://maitridiagnosticlab.in/services/hormones-and-cancer-markers">Hormones & Cancer Markers</a>, <a href="https://maitridiagnosticlab.in/services/clinical-pathology">Clinical Pathology</a>, and <a href="https://maitridiagnosticlab.in/services/infectious-disease-serology">Infectious Disease Serology</a>.
     </p>
 
     <p>
@@ -149,12 +149,12 @@
 	<div class="vc_toggle_content">
 
     <p>
-      <a href="https://maitridiagnosticlab.com/services/histopathology" target="_blank">Histopathology</a> is the speciality that deals with microscopic evaluation of tissues by trained and experienced pathologists for definitive diagnosis of disease.</p>
+      <a href="https://maitridiagnosticlab.in/services/histopathology" target="_blank">Histopathology</a> is the speciality that deals with microscopic evaluation of tissues by trained and experienced pathologists for definitive diagnosis of disease.</p>
 </div>
 </div>
 <div id="1447064555113-315c72fb-176e" class="vc_toggle vc_toggle_default vc_toggle_color_default  vc_toggle_size_md">
 	<div class="vc_toggle_title"><h4>What is a biopsy?</h4><i class="vc_toggle_icon"></i></div>
-	<div class="vc_toggle_content"><p>A biopsy is a sample of tissue. For certain suspected diseases and conditions, doctors will remove a small sample of tissue for analysis by a <a href="https://maitridiagnosticlab.com/doctors">pathologist</a>. This tissue is typically treated using special stains and/or other chemicals so it can be examined under a microscope and/or using molecular and other tests to learn more about the biology of the tissue. Biopsies are the single most important way to diagnose certain diseases, such as cancer.</p>
+	<div class="vc_toggle_content"><p>A biopsy is a sample of tissue. For certain suspected diseases and conditions, doctors will remove a small sample of tissue for analysis by a <a href="https://maitridiagnosticlab.in/doctors">pathologist</a>. This tissue is typically treated using special stains and/or other chemicals so it can be examined under a microscope and/or using molecular and other tests to learn more about the biology of the tissue. Biopsies are the single most important way to diagnose certain diseases, such as cancer.</p>
 </div>
 </div>
 <div id="1447065558213-dca24fc1-47a1" class="vc_toggle vc_toggle_default vc_toggle_color_default  vc_toggle_size_md">
@@ -168,7 +168,7 @@
 
 <div class="vc_toggle_content">
 <p>Yes. We encourage you to consult us for a second opinion, which is useful for making a final accurate diagnosis. To request a second opinion, visit our 
-<a href="{{route('appointment-booking')}}" target="_blank">Book an appointment </a>Page or <a href="https://maitridiagnosticlab.com/contact-us">contact us</a>.
+<a href="{{route('appointment-booking')}}" target="_blank">Book an appointment </a>Page or <a href="https://maitridiagnosticlab.in/contact-us">contact us</a>.
 </p>
 </div>
 
@@ -184,7 +184,7 @@
 
 	<div class="vc_toggle_content">
     <p>
-      When you <a href="https://maitridiagnosticlab.com/contact-us" target="_blank">contact us</a>, 
+      When you <a href="https://maitridiagnosticlab.in/contact-us" target="_blank">contact us</a>, 
       we will provide you with information about sending us your slides via messenger (if local) or by express mail service.
     </p>
   </div>
@@ -206,7 +206,7 @@
 	<div class="vc_toggle_content">
 
     <p>
-      It depends upon your test. We offer competitive pricing for <a href="https://maitridiagnosticlab.com/blood-test-ambala-haryana">blood tests</a>, <a href="https://maitridiagnosticlab.com/thyroid-test-ambala-haryana">thyroid tests</a>, and <a href="https://maitridiagnosticlab.com/full-body-checkup-after-30-ambala-haryana">full body checkup packages</a>. For more details, visit our&nbsp;
+      It depends upon your test. We offer competitive pricing for <a href="https://maitridiagnosticlab.in/blood-test-ambala-haryana">blood tests</a>, <a href="https://maitridiagnosticlab.in/thyroid-test-ambala-haryana">thyroid tests</a>, and <a href="https://maitridiagnosticlab.in/full-body-checkup-after-30-ambala-haryana">full body checkup packages</a>. For more details, visit our&nbsp;
       <a href="{{route('price-list')}}" target="_blank">Price list</a>&nbsp;page.
     </p>
 </div>

@@ -15,7 +15,7 @@
 <script type="text/javascript" src="/_static/js/wombat.js?v=txqj7nKC" charset="utf-8"></script> -->
 <!-- <script type="text/javascript">
   __wm.init("https://web.archive.org/web");
-  __wm.wombat("http://maitridiagnosticlab.com:80/","20190609031406","https://web.archive.org/","web","/_static/",
+  __wm.wombat("http://maitridiagnosticlab.in:80/","20190609031406","https://web.archive.org/","web","/_static/",
           "1560050046");
 </script> -->
 
@@ -68,16 +68,16 @@
 <!-- Favicon -->
 <link rel="icon" href="{{ asset('favicon.ico') }}" type="image/x-icon">
 
-<!-- <script type="application/ld+json">{"@context":"https:\/\/web.archive.org\/web\/20190609031406\/http:\/\/schema.org","@type":"WebSite","@id":"#website","url":"https:\/\/web.archive.org\/web\/20190609031406\/http:\/\/maitridiagnosticlab.com\/","name":"MaitriDiagnosticLab","potentialAction":{"@type":"SearchAction","target":"https:\/\/web.archive.org\/web\/20190609031406\/http:\/\/maitridiagnosticlab.com\/?s={search_term_string}","query-input":"required name=search_term_string"}}</script> -->
+<!-- <script type="application/ld+json">{"@context":"https:\/\/web.archive.org\/web\/20190609031406\/http:\/\/schema.org","@type":"WebSite","@id":"#website","url":"https:\/\/web.archive.org\/web\/20190609031406\/http:\/\/maitridiagnosticlab.in\/","name":"MaitriDiagnosticLab","potentialAction":{"@type":"SearchAction","target":"https:\/\/web.archive.org\/web\/20190609031406\/http:\/\/maitridiagnosticlab.in\/?s={search_term_string}","query-input":"required name=search_term_string"}}</script> -->
 <!-- <meta name="google-site-verification" content="Otl1i9xLYaO2GhVMMmvJidXiBMTzepn1ZDjXKVfya0Y"/> -->
 <!-- / Yoast SEO plugin. -->
 
 <!-- <link rel="dns-prefetch" href="http://fonts.googleapis.com/"/> -->
 <!-- <link rel="dns-prefetch" href="http://s.w.org/"/> -->
-<!-- <link rel="alternate" type="application/rss+xml" title="Maitri » Feed" href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.com/feed/"/> -->
-<!-- <link rel="alternate" type="application/rss+xml" title="Maitri » Comments Feed" href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.com/comments/feed/"/> -->
+<!-- <link rel="alternate" type="application/rss+xml" title="Maitri » Feed" href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.in/feed/"/> -->
+<!-- <link rel="alternate" type="application/rss+xml" title="Maitri » Comments Feed" href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.in/comments/feed/"/> -->
       <!--   <script type="text/javascript">
-            window._wpemojiSettings = {"baseUrl":"https:\/\/web.archive.org\/web\/20190609031406\/https:\/\/s.w.org\/images\/core\/emoji\/2.2.1\/72x72\/","ext":".png","svgUrl":"https:\/\/web.archive.org\/web\/20190609031406\/https:\/\/s.w.org\/images\/core\/emoji\/2.2.1\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/web.archive.org\/web\/20190609031406\/http:\/\/maitridiagnosticlab.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=4.7.13"}};
+            window._wpemojiSettings = {"baseUrl":"https:\/\/web.archive.org\/web\/20190609031406\/https:\/\/s.w.org\/images\/core\/emoji\/2.2.1\/72x72\/","ext":".png","svgUrl":"https:\/\/web.archive.org\/web\/20190609031406\/https:\/\/s.w.org\/images\/core\/emoji\/2.2.1\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/web.archive.org\/web\/20190609031406\/http:\/\/maitridiagnosticlab.in\/wp-includes\/js\/wp-emoji-release.min.js?ver=4.7.13"}};
             !function(a,b,c){function d(a){var b,c,d,e,f=String.fromCharCode;if(!k||!k.fillText)return!1;switch(k.clearRect(0,0,j.width,j.height),k.textBaseline="top",k.font="600 32px Arial",a){case"flag":return k.fillText(f(55356,56826,55356,56819),0,0),!(j.toDataURL().length<3e3)&&(k.clearRect(0,0,j.width,j.height),k.fillText(f(55356,57331,65039,8205,55356,57096),0,0),b=j.toDataURL(),k.clearRect(0,0,j.width,j.height),k.fillText(f(55356,57331,55356,57096),0,0),c=j.toDataURL(),b!==c);case"emoji4":return k.fillText(f(55357,56425,55356,57341,8205,55357,56507),0,0),d=j.toDataURL(),k.clearRect(0,0,j.width,j.height),k.fillText(f(55357,56425,55356,57341,55357,56507),0,0),e=j.toDataURL(),d!==e}return!1}function e(a){var c=b.createElement("script");c.src=a,c.defer=c.type="text/javascript",b.getElementsByTagName("head")[0].appendChild(c)}var f,g,h,i,j=b.createElement("canvas"),k=j.getContext&&j.getContext("2d");for(i=Array("flag","emoji4"),c.supports={everything:!0,everythingExceptFlag:!0},h=0;h<i.length;h++)c.supports[i[h]]=d(i[h]),c.supports.everything=c.supports.everything&&c.supports[i[h]],"flag"!==i[h]&&(c.supports.everythingExceptFlag=c.supports.everythingExceptFlag&&c.supports[i[h]]);c.supports.everythingExceptFlag=c.supports.everythingExceptFlag&&!c.supports.flag,c.DOMReady=!1,c.readyCallback=function(){c.DOMReady=!0},c.supports.everything||(g=function(){c.readyCallback()},b.addEventListener?(b.addEventListener("DOMContentLoaded",g,!1),a.addEventListener("load",g,!1)):(a.attachEvent("onload",g),b.attachEvent("onreadystatechange",function(){"complete"===b.readyState&&c.readyCallback()})),f=c.source||{},f.concatemoji?e(f.concatemoji):f.wpemoji&&f.twemoji&&(e(f.twemoji),e(f.wpemoji)))}(window,document,window._wpemojiSettings);
         </script> -->
 
@@ -109,15 +109,15 @@ img.emoji {
 
 
 
-<link rel="https://api.w.org/" href="http://maitridiagnosticlab.com/wp-json/"/>
-<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://maitridiagnosticlab.com/xmlrpc.php?rsd"/>
-<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://maitridiagnosticlab.com/wp-includes/wlwmanifest.xml"/> 
+<link rel="https://api.w.org/" href="http://maitridiagnosticlab.in/wp-json/"/>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://maitridiagnosticlab.in/xmlrpc.php?rsd"/>
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://maitridiagnosticlab.in/wp-includes/wlwmanifest.xml"/> 
 <!-- <meta name="generator" content="WordPress 4.7.13"/> -->
 <link rel="shortlink" href="{{route('home')}}"/>
-<!-- <link rel="alternate" type="application/json+oembed" href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.com/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fmaitridiagnosticlab.com%2F"/> -->
-<!-- <link rel="alternate" type="text/xml+oembed" href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.com/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fmaitridiagnosticlab.com%2F&amp;format=xml"/> -->
+<!-- <link rel="alternate" type="application/json+oembed" href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.in/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fmaitridiagnosticlab.in%2F"/> -->
+<!-- <link rel="alternate" type="text/xml+oembed" href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.in/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fmaitridiagnosticlab.in%2F&amp;format=xml"/> -->
 <!-- <meta name="generator" content="Powered by Visual Composer - drag and drop page builder for WordPress."/> -->
-<!--[if lte IE 9]><link rel="stylesheet" type="text/css" href="http://maitridiagnosticlab.com/wp-content/plugins/js_composer/assets/css/vc_lte_ie9.min.css" media="screen"><![endif]--><!--[if IE  8]><link rel="stylesheet" type="text/css" href="http://maitridiagnosticlab.com/wp-content/plugins/js_composer/assets/css/vc-ie8.min.css" media="screen"><![endif]-->
+<!--[if lte IE 9]><link rel="stylesheet" type="text/css" href="http://maitridiagnosticlab.in/wp-content/plugins/js_composer/assets/css/vc_lte_ie9.min.css" media="screen"><![endif]--><!--[if IE  8]><link rel="stylesheet" type="text/css" href="http://maitridiagnosticlab.in/wp-content/plugins/js_composer/assets/css/vc-ie8.min.css" media="screen"><![endif]-->
 <link rel="icon" href="{{asset('maitridiagnosticlab/wp-content/uploads/2017/01/pathology-lab-maitri.gif')}}" sizes="32x32"/>
 <link rel="icon" href="{{asset('maitridiagnosticlab/wp-content/uploads/2017/01/pathology-lab-maitri.gif')}}" sizes="192x192"/>
 <link rel="apple-touch-icon-precomposed" href="{{asset('maitridiagnosticlab/wp-content/uploads/2017/01/pathology-lab-maitri.gif')}}"/>
@@ -133,21 +133,6 @@ img.emoji {
   ga('send', 'pageview');
 
 </script> -->
-
-<!-- Facebook Pixel Code -->
-<!-- <script>
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
-document,'script','https://web.archive.org/web/20190609031406/https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '835564206582163'); // Insert your pixel ID here.
-fbq('track', 'PageView');
-</script> -->
-<!-- <noscript><img height="1" width="1" style="display:none" src="https://web.archive.org/web/20190609031406im_/https://www.facebook.com/tr?id=835564206582163&amp;ev=PageView&amp;noscript=1"/></noscript> -->
-<!-- DO NOT MODIFY -->
-<!-- End Facebook Pixel Code -->
-
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/simple-line-icons/2.5.5/css/simple-line-icons.min.css" integrity="sha512-QKC1UZ/ZHNgFzVKSAhV5v5j73eeL9EEN289eKAEFaAjgAiobVAnVv/AGuPbXsKl1dNoel3kNr6PYnSiTzVVBCw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
@@ -168,10 +153,10 @@ fbq('track', 'PageView');
 {
   "@context": "https://schema.org",
   "@type": "MedicalBusiness",
-  "@id": "https://maitridiagnosticlab.com/#medicalbusiness",
+  "@id": "https://maitridiagnosticlab.in/#organization",
   "name": "Maitri Diagnostic Lab",
-  "image": "https://maitridiagnosticlab.com/maitridiagnosticlab/wp-content/uploads/2017/01/Maitri-Diagnostics.png",
-  "url": "https://maitridiagnosticlab.com/",
+  "image": "https://maitridiagnosticlab.in/maitridiagnosticlab/wp-content/uploads/2017/01/Maitri-Diagnostics.png",
+  "url": "https://maitridiagnosticlab.in/",
   "telephone": "+91-8708920805",
   "email": "aks23bali@gmail.com",
   "priceRange": "₹₹",
@@ -219,7 +204,7 @@ fbq('track', 'PageView');
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://maitridiagnosticlab.com/"
+      "item": "https://maitridiagnosticlab.in/"
     }
   ]
 }
@@ -227,14 +212,6 @@ fbq('track', 'PageView');
 
 <meta name="google-site-verification" content="nFSUL-_jrFcmXMnlQd_JjClrexKlU9XfIbtyaTccF0o" />
 </head>
-<script>fbq('track', 'Cancer Day Appointment');</script>
-<script>
-fbq('track', 'Lead', {
-value: 1,
-currency: 'INR'
-});
-</script>
-
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.0.0/css/font-awesome.min.css" integrity="sha512-FEQLazq9ecqLN5T6wWq26hCZf7kPqUbFC9vsHNbXMJtSZZWAcbJspT+/NEAQkBfFReZ8r9QlA9JHaAuo28MTJA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
@@ -246,7 +223,7 @@ currency: 'INR'
 <div id="wm-ipp" style="position:fixed;left:0;top:0;right:0;">
 <div id="donato" style="position:relative;width:100%;">
   <div id="donato-base">
-    <iframe id="donato-if" src="https://archive.org/includes/donate.php?as_page=1&amp;platform=wb&amp;referer=https%3A//web.archive.org/web/20190609031406/http%3A//maitridiagnosticlab.com/"
+    <iframe id="donato-if" src="https://archive.org/includes/donate.php?as_page=1&amp;platform=wb&amp;referer=https%3A//web.archive.org/web/20190609031406/http%3A//maitridiagnosticlab.in/"
         scrolling="no" frameborder="0" style="width:100%; height:100%">
     </iframe>
   </div>
@@ -256,11 +233,11 @@ currency: 'INR'
       <a href="/web/" title="Wayback Machine home page"><img src="/_static/images/toolbar/wayback-toolbar-logo-200.png" srcset="/_static/images/toolbar/wayback-toolbar-logo-100.png, /_static/images/toolbar/wayback-toolbar-logo-150.png 1.5x, /_static/images/toolbar/wayback-toolbar-logo-200.png 2x" alt="Wayback Machine" style="width:100px" border="0" /></a>
     </div>
     <div class="c" style="display:flex;flex-flow:column nowrap;justify-content:space-between;flex:1;">
-      <form class="u" style="display:flex;flex-direction:row;flex-wrap:nowrap;" target="_top" method="get" action="/web/submit" name="wmtb" id="wmtb"><input type="text" name="url" id="wmtbURL" value="http://maitridiagnosticlab.com/" onfocus="this.focus();this.select();" style="flex:1;"/><input type="hidden" name="type" value="replay" /><input type="hidden" name="date" value="20190609031406" /><input type="submit" value="Go" />
+      <form class="u" style="display:flex;flex-direction:row;flex-wrap:nowrap;" target="_top" method="get" action="/web/submit" name="wmtb" id="wmtb"><input type="text" name="url" id="wmtbURL" value="http://maitridiagnosticlab.in/" onfocus="this.focus();this.select();" style="flex:1;"/><input type="hidden" name="type" value="replay" /><input type="hidden" name="date" value="20190609031406" /><input type="submit" value="Go" />
       </form>
       <div style="display:flex;flex-flow:row nowrap;align-items:flex-end;">
                 <div class="s" id="wm-nav-captures" style="flex:1;">
-                    <a class="t" href="/web/20190609031406*/http://maitridiagnosticlab.com/" title="See a list of every capture for this URL">26 captures</a>
+                    <a class="t" href="/web/20190609031406*/http://maitridiagnosticlab.in/" title="See a list of every capture for this URL">26 captures</a>
           <div class="r" title="Timespan for captures of this URL">13 Aug 2017 - 01 Feb 2022</div>
           </div>
         <div class="k">
@@ -277,21 +254,21 @@ currency: 'INR'
         <tbody>
           <!-- NEXT/PREV MONTH NAV AND MONTH INDICATOR -->
           <tr class="m">
-            <td class="b" nowrap="nowrap"><a href="https://web.archive.org/web/20190124090553/http://maitridiagnosticlab.com:80/" title="24 Jan 2019"><strong>Jan</strong></a></td>
+            <td class="b" nowrap="nowrap"><a href="https://web.archive.org/web/20190124090553/http://maitridiagnosticlab.in:80/" title="24 Jan 2019"><strong>Jan</strong></a></td>
             <td class="c" id="displayMonthEl" title="You are here: 03:14:06 Jun 09, 2019">JUN</td>
-            <td class="f" nowrap="nowrap"><a href="https://web.archive.org/web/20190710004449/http://maitridiagnosticlab.com/" title="10 Jul 2019"><strong>Jul</strong></a></td>
+            <td class="f" nowrap="nowrap"><a href="https://web.archive.org/web/20190710004449/http://maitridiagnosticlab.in/" title="10 Jul 2019"><strong>Jul</strong></a></td>
           </tr>
           <!-- NEXT/PREV CAPTURE NAV AND DAY OF MONTH INDICATOR -->
           <tr class="d">
-            <td class="b" nowrap="nowrap"><a href="https://web.archive.org/web/20190124090553/http://maitridiagnosticlab.com:80/" title="09:05:53 Jan 24, 2019"><img src="/_static/images/toolbar/wm_tb_prv_on.png" alt="Previous capture" width="14" height="16" border="0" /></a></td>
+            <td class="b" nowrap="nowrap"><a href="https://web.archive.org/web/20190124090553/http://maitridiagnosticlab.in:80/" title="09:05:53 Jan 24, 2019"><img src="/_static/images/toolbar/wm_tb_prv_on.png" alt="Previous capture" width="14" height="16" border="0" /></a></td>
             <td class="c" id="displayDayEl" style="width:34px;font-size:22px;white-space:nowrap;" title="You are here: 03:14:06 Jun 09, 2019">09</td>
-            <td class="f" nowrap="nowrap"><a href="https://web.archive.org/web/20190710004449/http://maitridiagnosticlab.com/" title="00:44:49 Jul 10, 2019"><img src="/_static/images/toolbar/wm_tb_nxt_on.png" alt="Next capture" width="14" height="16" border="0" /></a></td>
+            <td class="f" nowrap="nowrap"><a href="https://web.archive.org/web/20190710004449/http://maitridiagnosticlab.in/" title="00:44:49 Jul 10, 2019"><img src="/_static/images/toolbar/wm_tb_nxt_on.png" alt="Next capture" width="14" height="16" border="0" /></a></td>
           </tr>
           <!-- NEXT/PREV YEAR NAV AND YEAR INDICATOR -->
           <tr class="y">
-            <td class="b" nowrap="nowrap"><a href="https://web.archive.org/web/20180511215457/http://maitridiagnosticlab.com:80/" title="11 May 2018"><strong>2018</strong></a></td>
+            <td class="b" nowrap="nowrap"><a href="https://web.archive.org/web/20180511215457/http://maitridiagnosticlab.in:80/" title="11 May 2018"><strong>2018</strong></a></td>
             <td class="c" id="displayYearEl" title="You are here: 03:14:06 Jun 09, 2019">2019</td>
-            <td class="f" nowrap="nowrap"><a href="https://web.archive.org/web/20200815200624/https://maitridiagnosticlab.com/" title="15 Aug 2020"><strong>2020</strong></a></td>
+            <td class="f" nowrap="nowrap"><a href="https://web.archive.org/web/20200815200624/https://maitridiagnosticlab.in/" title="15 Aug 2020"><strong>2020</strong></a></td>
           </tr>
         </tbody>
       </table>
@@ -313,7 +290,7 @@ currency: 'INR'
         <a id="wm-tb-close" href="#close" style="top:-2px;" title="Close the toolbar"><span class="iconochive-remove-circle" style="color:#888888;font-size:240%;"></span></a>
       </div>
       <div id="wm-share" class="xxs">
-        <a href="/web/20190609031406/http://web.archive.org/screenshot/http://maitridiagnosticlab.com/"
+        <a href="/web/20190609031406/http://web.archive.org/screenshot/http://maitridiagnosticlab.in/"
            id="wm-screenshot"
            title="screenshot">
           <span class="wm-icon-screen-shot"></span>
@@ -321,8 +298,8 @@ currency: 'INR'
         <a href="#" id="wm-video" title="video">
           <span class="iconochive-movies"></span>
         </a>
-        <a id="wm-share-facebook" href="#" data-url="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.com:80/" title="Share on Facebook" style="margin-right:5px;" target="_blank"><span class="iconochive-facebook" style="color:#3b5998;font-size:160%;"></span></a>
-        <a id="wm-share-twitter" href="#" data-url="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.com:80/" title="Share on Twitter" style="margin-right:5px;" target="_blank"><span class="iconochive-twitter" style="color:#1dcaff;font-size:160%;"></span></a>
+        <a id="wm-share-facebook" href="#" data-url="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.in:80/" title="Share on Facebook" style="margin-right:5px;" target="_blank"><span class="iconochive-facebook" style="color:#3b5998;font-size:160%;"></span></a>
+        <a id="wm-share-twitter" href="#" data-url="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.in:80/" title="Share on Twitter" style="margin-right:5px;" target="_blank"><span class="iconochive-twitter" style="color:#1dcaff;font-size:160%;"></span></a>
       </div>
       <div style="padding-right:2px;text-align:right;white-space:nowrap;">
         <a id="wm-expand" class="wm-btn wm-closed" href="#expand" onclick="__wm.ex(event);return false;"><span id="wm-expand-icon" class="iconochive-down-solid"></span> <span class="xxs" style="font-size:80%;">About this capture</span></a>
@@ -366,7 +343,7 @@ currency: 'INR'
 
 
 <script type="text/javascript">//<![CDATA[
-__wm.bt(700,27,25,2,"web","http://maitridiagnosticlab.com/","20190609031406",1996,"/_static/",["/_static/css/banner-styles.css?v=S1zqJCYt","/_static/css/iconochive.css?v=qtvMKcIJ"], false);
+__wm.bt(700,27,25,2,"web","http://maitridiagnosticlab.in/","20190609031406",1996,"/_static/",["/_static/css/banner-styles.css?v=S1zqJCYt","/_static/css/iconochive.css?v=qtvMKcIJ"], false);
   __wm.rw(1);
 //]]></script>
 <!-- END WAYBACK TOOLBAR INSERT -->
@@ -385,9 +362,9 @@ __wm.bt(700,27,25,2,"web","http://maitridiagnosticlab.com/","20190609031406",199
 <li id="menu-item-2051" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2051"><a title="FAQ" href="{{route('faq')}}">FAQ</a></li>
 <li id="menu-item-2050" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2050"><a title="TEST LIST" href="{{route('test-list')}}">TEST LIST</a></li>
 <li id="menu-item-2052" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2052"><a title="Price List" href="{{route('price-list')}}">Price List</a></li>
-<!-- <li id="menu-item-1871" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1871"><a title="Blog" href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.com/blog/">Blog</a></li> -->
+<!-- <li id="menu-item-1871" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1871"><a title="Blog" href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.in/blog/">Blog</a></li> -->
 <!-- <li id="menu-item-2109" class="bop-nav-search menu-item menu-item-type-search menu-item-object- menu-item-2109">            
-<form class="bop-nav-search menu-item menu-item-type-search menu-item-object- menu-item-2109" role="search" method="get" action="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.com/">
+<form class="bop-nav-search menu-item menu-item-type-search menu-item-object- menu-item-2109" role="search" method="get" action="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.in/">
 <div>
 <label class="screen-reader-text" for="s">Search</label>                    
 <input type="text" value="" name="s" id="s"/>
@@ -583,10 +560,10 @@ __wm.bt(700,27,25,2,"web","http://maitridiagnosticlab.com/","20190609031406",199
 
     <li class="media">
 
-     <a href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.com/thairad-ka-kya-rate-hai/" class="media-photo" style="background-image:url('/web/20190609031406im_/http://maitridiagnosticlab.com/ http:/maitridiagnosticlab.com/wp-content/uploads/2017/01/Symptoms-of-typhoid-150x150.jpg ')"></a> 
+     <a href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.in/thairad-ka-kya-rate-hai/" class="media-photo" style="background-image:url('/web/20190609031406im_/http://maitridiagnosticlab.in/ http:/maitridiagnosticlab.in/wp-content/uploads/2017/01/Symptoms-of-typhoid-150x150.jpg ')"></a> 
 
      <h5 class="media-heading">
-      <a href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.com/thairad-ka-kya-rate-hai/">Thairad ka kya rate hai?</a>
+      <a href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.in/thairad-ka-kya-rate-hai/">Thairad ka kya rate hai?</a>
       <small>Jan 27</small> 
      </h5>
      
@@ -597,10 +574,10 @@ __wm.bt(700,27,25,2,"web","http://maitridiagnosticlab.com/","20190609031406",199
 
     <li class="media">
 
-     <a href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.com/trend-in-ambala/" class="media-photo" style="background-image:url('/web/20190609031406im_/http://maitridiagnosticlab.com/ http:/maitridiagnosticlab.com/wp-content/uploads/2016/01/TREND-IN-AMBALA-150x150.jpg ')"></a> 
+     <a href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.in/trend-in-ambala/" class="media-photo" style="background-image:url('/web/20190609031406im_/http://maitridiagnosticlab.in/ http:/maitridiagnosticlab.in/wp-content/uploads/2016/01/TREND-IN-AMBALA-150x150.jpg ')"></a> 
 
      <h5 class="media-heading">
-      <a href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.com/trend-in-ambala/">Trend in ambala</a>
+      <a href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.in/trend-in-ambala/">Trend in ambala</a>
       <small>Jan 8</small> 
      </h5>
      
@@ -611,10 +588,10 @@ __wm.bt(700,27,25,2,"web","http://maitridiagnosticlab.com/","20190609031406",199
 
     <li class="media">
 
-     <a href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.com/the-myth-of-health-package/" class="media-photo" style="background-image:url('/web/20190609031406im_/http://maitridiagnosticlab.com/ http:/maitridiagnosticlab.com/wp-content/uploads/2016/01/THE-MYTH-OF-HEALTH-PACKAGE-150x150.png ')"></a> 
+     <a href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.in/the-myth-of-health-package/" class="media-photo" style="background-image:url('/web/20190609031406im_/http://maitridiagnosticlab.in/ http:/maitridiagnosticlab.in/wp-content/uploads/2016/01/THE-MYTH-OF-HEALTH-PACKAGE-150x150.png ')"></a> 
 
      <h5 class="media-heading">
-      <a href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.com/the-myth-of-health-package/">The myth of health package</a>
+      <a href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.in/the-myth-of-health-package/">The myth of health package</a>
       <small>Jan 6</small> 
      </h5>
      
@@ -651,7 +628,7 @@ __wm.bt(700,27,25,2,"web","http://maitridiagnosticlab.com/","20190609031406",199
 
 <script type="text/javascript">
 /* <![CDATA[ */
-var wpcf7 = {"apiSettings":{"root":"https:\/\/web.archive.org\/web\/20190609031406\/http:\/\/maitridiagnosticlab.com\/wp-json\/contact-form-7\/v1","namespace":"contact-form-7\/v1"},"recaptcha":{"messages":{"empty":"Please verify that you are not a robot."}},"cached":"1"};
+var wpcf7 = {"apiSettings":{"root":"https:\/\/web.archive.org\/web\/20190609031406\/http:\/\/maitridiagnosticlab.in\/wp-json\/contact-form-7\/v1","namespace":"contact-form-7\/v1"},"recaptcha":{"messages":{"empty":"Please verify that you are not a robot."}},"cached":"1"};
 /* ]]> */
 </script>
 
@@ -721,7 +698,7 @@ Page Caching using disk: enhanced
 Minified using disk
 Database Caching 1/138 queries in 0.112 seconds using disk
 
- Served from: maitridiagnosticlab.com @ 2019-06-09 03:05:31 by W3 Total Cache --><!--
+ Served from: maitridiagnosticlab.in @ 2019-06-09 03:05:31 by W3 Total Cache --><!--
      FILE ARCHIVED ON 03:14:06 Jun 09, 2019 AND RETRIEVED FROM THE
      INTERNET ARCHIVE ON 12:12:25 May 16, 2023.
      JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.

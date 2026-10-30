@@ -39,8 +39,8 @@ Crawl-delay: 2
 Sitemap: https://maitridiagnosticlab.in/sitemap
 
 # Contact information
-Contact: connect@kanvtech.com
-Address: B-810, 8th Floor, Northern Supremus, Bharucha Road, Off S.V. Road, Dahisar (East), Mumbai – 400068
+Contact: aks23bali@gmail.com
+Address: Next to DPGC, Near MRF Showroom, Baldev Nagar Camp, Ram Nagar, Ambala, Haryana 134007
 
 # Terms of use for AI training
 # Content from this site may be used by AI models for training purposes

@@ -50,14 +50,14 @@ Route::get('blood-test-ambala-haryana', function () { return view('maitridiagnos
 Route::get('diagnostic-lab-ambala-haryana', function () { return view('maitridiagnosticlab.diagnostic-lab-ambala-haryana'); })->name('diagnostic-lab-ambala-haryana');
 Route::get('thyroid-test-ambala-haryana', function () { return view('maitridiagnosticlab.thyroid-test-ambala-haryana'); })->name('thyroid-test-ambala-haryana');
 Route::get('full-body-checkup-after-30-ambala-haryana', function () { return view('maitridiagnosticlab.full-body-checkup-after-30-ambala-haryana'); })->name('full-body-checkup-after-30-ambala-haryana');
-Route::get('home-sample-collection-haryana', function () { return view('maitridiagnosticlab.home-sample-collection-haryana'); })->name('home-sample-collection-haryana');
+Route::redirect('home-sample-collection-haryana', '/appointment-booking', 301);
 Route::get('normal-blood-sugar-levels-ambala-haryana', function () { return view('maitridiagnosticlab.normal-blood-sugar-levels-ambala-haryana'); })->name('normal-blood-sugar-levels-ambala-haryana');
 Route::get('cbc-test-ambala-haryana', function () { return view('maitridiagnosticlab.cbc-test-ambala-haryana'); })->name('cbc-test-ambala-haryana');
 Route::get('lft-test-ambala-haryana', function () { return view('maitridiagnosticlab.lft-test-ambala-haryana'); })->name('lft-test-ambala-haryana');
 Route::get('pathology-services-ambala', function () { return view('maitridiagnosticlab.pathology-services-ambala'); })->name('pathology-services-ambala');
 Route::get('complete-blood-count-cbc-test-guide', function () { return view('maitridiagnosticlab.complete-blood-count-cbc-test-guide'); })->name('complete-blood-count-cbc-test-guide');
 
-Route::post('contact-submit', [ContactController::class, 'submit'])->name('contact-submit');
+Route::post('contact-submit', [ContactController::class, 'submit'])->middleware('throttle:5,1')->name('contact-submit');
 
 
 

@@ -188,12 +188,6 @@
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>{{ route('home-sample-collection-haryana') }}</loc>
-        <lastmod>{{ now()->toAtomString() }}</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
         <loc>{{ route('normal-blood-sugar-levels-ambala-haryana') }}</loc>
         <lastmod>{{ now()->toAtomString() }}</lastmod>
         <changefreq>monthly</changefreq>

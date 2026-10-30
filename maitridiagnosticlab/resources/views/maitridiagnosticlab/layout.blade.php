@@ -35,7 +35,7 @@
 
 <title>@yield('title', 'Maitri Diagnostic Lab | Trusted Pathology Lab in Ambala')</title>
 
-<meta name="description" content="@yield('meta_description', 'Maitri Diagnostic Lab in Ambala offers accurate blood tests, pathology services, and home sample collection with expert pathologists.')">
+<meta name="description" content="@yield('meta_description', 'Maitri Diagnostic Lab in Ambala offers accurate blood tests and pathology services with expert pathologists.')">
 
 <link rel="canonical" href="{{ url()->current() }}">
 

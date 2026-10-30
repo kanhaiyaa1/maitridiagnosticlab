@@ -2,7 +2,7 @@
 
 @section('title', 'Maitri Diagnostic Lab in Ambala | Trusted Pathology & Blood Tests')
 
-@section('meta_description', 'Maitri Diagnostic Lab in Ambala offers accurate blood tests, pathology services, and home sample collection. Trusted by local families for reliable reports.')
+@section('meta_description', 'Maitri Diagnostic Lab in Ambala offers accurate blood tests and pathology services. Trusted by local families for reliable reports.')
 
 @section('main')
 
@@ -230,7 +230,7 @@
     <div class="wpb_text_column wpb_content_element ">
         <div class="wpb_wrapper">
             <p>
-Maitri Diagnostic Lab is a trusted pathology laboratory in Ambala, Haryana, providing accurate blood tests, advanced diagnostic services, and convenient home sample collection. Our experienced pathologists personally oversee every stage of testing to ensure reliable and timely reports for patients and doctors.
+Maitri Diagnostic Lab is a trusted pathology laboratory in Ambala, Haryana, providing accurate blood tests and advanced diagnostic services. Our experienced pathologists personally oversee every stage of testing to ensure reliable and timely reports for patients and doctors.
 </p>
 
 
@@ -961,9 +961,9 @@ style="background-image:url({{asset('maitridiagnosticlab/wp-content/uploads/2015
             Maitri Diagnostic Lab is widely trusted in Ambala for accurate blood tests, advanced pathology services, and reliable reporting overseen by experienced pathologists.
           </p>
 
-          <h3>Which pathology lab in Ambala offers home sample collection?</h3>
+          <h3>Where is Maitri Diagnostic Lab located in Ambala?</h3>
           <p>
-            Maitri Diagnostic Lab provides convenient home sample collection services across Ambala, making diagnostic testing comfortable and accessible for patients of all ages.
+            Maitri Diagnostic Lab is located next to DPGC, near MRF Showroom, Baldev Nagar Camp, Ram Nagar, Ambala, making diagnostic testing comfortable and accessible for patients of all ages.
           </p>
 
           <h3>Which diagnostic centre in Ambala gives fast and reliable reports?</h3>
@@ -1089,10 +1089,10 @@ class="vc_row wpb_row vc_row-fluid secondary_section text-center transparent_fil
     },
     {
       "@type": "Question",
-      "name": "Which pathology lab in Ambala offers home sample collection?",
+      "name": "Where is Maitri Diagnostic Lab located in Ambala?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Maitri Diagnostic Lab provides home sample collection services across Ambala, ensuring convenience, safety, and accurate diagnostic testing."
+        "text": "Maitri Diagnostic Lab is located next to DPGC, near MRF Showroom, Baldev Nagar Camp, Ram Nagar, Ambala, ensuring convenience, safety, and accurate diagnostic testing."
       }
     },
     {

@@ -55,7 +55,7 @@
     <div class="wpb_wrapper">
       <ul>
 <li>A comprehensive list of hormone investigations and common serum cancer biomarkers are available with us (refer to test menu for details).</li>
-<li>We have trained and experienced phlebotomists ensuring a hassle free experience during blood sample collection (correctly labelled samples collected in hospitals are also accepted in the lab).</li>
+<li>We have trained and experienced staff ensuring a hassle free experience during blood sample collection (correctly labelled samples collected in hospitals are also accepted in the lab).</li>
 <li>The tests are performed using a FDA approved automated immunoassay system based on the Enzyme Linked Fluorescent Assay principles.</li>
 <li>Any critical value(s) is informed to the patient by sms (if mobile number available) immediately upon testing the sample.</li>
 <li>Constant effort is made to maintain a turnaround time of maximum 4 hours between sample received by the lab and report generation.</li>

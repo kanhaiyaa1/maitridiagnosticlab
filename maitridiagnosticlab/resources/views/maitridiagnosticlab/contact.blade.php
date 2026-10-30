@@ -3,7 +3,7 @@
 
 @section('title','Contact Maitri Diagnostic Lab in Ambala | Address, Phone & Directions')
 @section('meta_title','Contact us: Maitri Diagnostic lab in Ambala City, Haryana, India')
-@section('meta_description','Contact Maitri Diagnostic Lab in Ambala for blood tests, pathology services, and home sample collection. Get directions, call us, or book an appointment easily.')
+@section('meta_description','Contact Maitri Diagnostic Lab in Ambala for blood tests and pathology services. Get directions, call us, or book an appointment easily.')
 @section('meta_keywords','Contact us: Maitri Diagnostic lab in Ambala City, Haryana, India')
 
 
@@ -60,6 +60,11 @@ Maitri Diagnostic Lab is conveniently located in Ambala, Haryana, and serves pat
 
 <form action="{{route('contact-submit')}}" method="post" >@csrf
 
+<div style="position:absolute; left:-9999px;" aria-hidden="true">
+	<label>Leave this field empty
+		<input type="text" name="website" value="" tabindex="-1" autocomplete="off">
+	</label>
+</div>
 
 <p>
 	<label>

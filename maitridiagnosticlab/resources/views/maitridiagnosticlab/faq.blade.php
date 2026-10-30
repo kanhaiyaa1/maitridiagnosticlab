@@ -1,8 +1,8 @@
 @extends('maitridiagnosticlab/layout')
 
 
-@section('title','Diagnostic Lab FAQs in Ambala | Blood Tests, Reports & Home Collection')
-@section('meta_description','Find answers to common questions about blood tests, pathology services, home sample collection, reports, and pricing at Maitri Diagnostic Lab in Ambala.')
+@section('title','Diagnostic Lab FAQs in Ambala | Blood Tests, Reports & Pricing')
+@section('meta_description','Find answers to common questions about blood tests, pathology services, reports, and pricing at Maitri Diagnostic Lab in Ambala.')
 
 @section('main')
 
@@ -14,10 +14,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Does Maitri Diagnostic Lab provide home sample collection in Ambala?",
+      "name": "Where is Maitri Diagnostic Lab located in Ambala?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, Maitri Diagnostic Lab offers home sample collection services across Ambala for selected blood tests and diagnostic investigations."
+        "text": "Maitri Diagnostic Lab is located next to DPGC, near MRF Showroom, Baldev Nagar Camp, Ram Nagar, Ambala. Samples are collected at the lab; you can book a convenient slot via appointment booking."
       }
     },
     {
@@ -73,14 +73,14 @@
 		<div class="row">
             <div class="wpb_column vc_column_container col-sm-12 margin_bottom_grid">
                 <div class="wpb_wrapper">
-<div id="home-sample-collection" class="vc_toggle vc_toggle_default vc_toggle_color_default vc_toggle_size_md">
+<div id="lab-location" class="vc_toggle vc_toggle_default vc_toggle_color_default vc_toggle_size_md">
     <div class="vc_toggle_title">
-        <h4>Does Maitri Diagnostic Lab provide home sample collection in Ambala?</h4>
+        <h4>Where is Maitri Diagnostic Lab located in Ambala?</h4>
         <i class="vc_toggle_icon"></i>
     </div>
     <div class="vc_toggle_content">
         <p>
-            Yes, Maitri Diagnostic Lab offers <a href="https://maitridiagnosticlab.in/home-sample-collection-haryana">home sample collection services</a> across Ambala for selected <a href="https://maitridiagnosticlab.in/blood-test-ambala-haryana">blood tests</a> and diagnostic investigations.
+            Maitri Diagnostic Lab is located next to DPGC, near MRF Showroom, Baldev Nagar Camp, Ram Nagar, Ambala. Samples for <a href="https://maitridiagnosticlab.in/blood-test-ambala-haryana">blood tests</a> are collected at the lab; book a convenient slot via <a href="{{route('appointment-booking')}}">appointment booking</a>.
         </p>
     </div>
 </div>
@@ -272,10 +272,10 @@
     },
     {
       "@type": "Question",
-      "name": "Does Maitri Diagnostic Lab provide home sample collection in Ambala?",
+      "name": "Where is Maitri Diagnostic Lab located in Ambala?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, Maitri Diagnostic Lab provides home sample collection services across Ambala for selected blood tests and diagnostic investigations."
+        "text": "Maitri Diagnostic Lab is located next to DPGC, near MRF Showroom, Baldev Nagar Camp, Ram Nagar, Ambala. Samples are collected at the lab; book a convenient slot via appointment booking."
       }
     },
     {

@@ -62,63 +62,8 @@
 <!-- Local SEO -->
 <meta name="geo.region" content="IN-HR">
 <meta name="geo.placename" content="Ambala">
-<meta name="geo.position" content="30.3752;76.7821">
-<meta name="ICBM" content="30.3752, 76.7821">
-
-<!-- Structured Data - Organization Schema -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": "https://maitridiagnosticlab.in",
-  "name": "Maitri Diagnostic Lab",
-  "image": "{{ asset('maitridiagnosticlab/wp-content/uploads/2017/01/Maitri-Diagnostics.png') }}",
-  "description": "Maitri Diagnostic Lab is a trusted pathology and diagnostic laboratory in Ambala, Haryana offering blood tests, pathology services, and home sample collection.",
-  "url": "https://maitridiagnosticlab.in",
-  "telephone": "+91-8708920805",
-  "email": "connect@kanvtech.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "B-810, 8th Floor, Northern Supremus, Bharucha Road, Off S.V. Road, Dahisar (East)",
-    "addressLocality": "Ambala",
-    "addressRegion": "Haryana",
-    "postalCode": "400068",
-    "addressCountry": "IN"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "30.3752",
-    "longitude": "76.7821"
-  },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-    "opens": "08:00",
-    "closes": "18:00"
-  },
-  "sameAs": [
-    "https://www.facebook.com/maitrilab/",
-    "https://twitter.com/maitriambala",
-    "https://www.instagram.com/maitri_diagnostic_lab"
-  ]
-}
-</script>
-
-<!-- Breadcrumb Schema -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://maitridiagnosticlab.in"
-    }
-  ]
-}
-</script>
+<meta name="geo.position" content="30.379753;76.794900">
+<meta name="ICBM" content="30.379753, 76.794900">
 
 <!-- Favicon -->
 <link rel="icon" href="{{ asset('favicon.ico') }}" type="image/x-icon">
@@ -228,6 +173,7 @@ fbq('track', 'PageView');
   "image": "https://maitridiagnosticlab.com/maitridiagnosticlab/wp-content/uploads/2017/01/Maitri-Diagnostics.png",
   "url": "https://maitridiagnosticlab.com/",
   "telephone": "+91-8708920805",
+  "email": "aks23bali@gmail.com",
   "priceRange": "₹₹",
   "address": {
     "@type": "PostalAddress",
@@ -239,8 +185,14 @@ fbq('track', 'PageView');
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": 30.3752,
-    "longitude": 76.7821
+    "latitude": 30.379753,
+    "longitude": 76.794900
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "opens": "08:00",
+    "closes": "18:00"
   },
   "sameAs": [
     "https://www.facebook.com/maitrilab/",

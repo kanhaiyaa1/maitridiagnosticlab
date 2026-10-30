@@ -182,7 +182,7 @@ img.emoji {
   "sameAs": [
     "https://www.facebook.com/maitrilab/",
     "https://twitter.com/maitriambala",
-    "https://www.instagram.com/maitri_diagnostic_lab",
+    "https://www.instagram.com/maitrilab",
     "https://share.google/T9geS4lTEjrTDsCCl"
   ],
   "medicalSpecialty": [
@@ -394,7 +394,7 @@ __wm.bt(700,27,25,2,"web","http://maitridiagnosticlab.in/","20190609031406",1996
 <!--    ========================= SOCIAL ICONS BAR ========================  -->
     <!-- <a title="" href="#" class="social_links"><i class="fa fa-share-alt"></i></a> -->
 
-    <div class="team_social"><a href="https://web.archive.org/web/20190609031406/https://www.facebook.com/maitrilab/" title="Facebook"><i class="fa fa fa-facebook"></i></a><a href="https://web.archive.org/web/20190609031406/https://twitter.com/maitriambala" title="Twitter"><i class="fa fa fa-twitter"></i></a><a href="https://web.archive.org/web/20190609031406/https://www.instagram.com/maitri_diagnostic_lab" title="Instagram"><i class="fa fa fa-instagram"></i></a></div>
+    <div class="team_social"><a href="https://web.archive.org/web/20190609031406/https://www.facebook.com/maitrilab/" title="Facebook"><i class="fa fa fa-facebook"></i></a><a href="https://web.archive.org/web/20190609031406/https://twitter.com/maitriambala" title="Twitter"><i class="fa fa fa-twitter"></i></a><a href="https://web.archive.org/web/20190609031406/https://www.instagram.com/maitrilab" title="Instagram"><i class="fa fa fa-instagram"></i></a></div>
 
 <!--      END ========================= SOCIAL ICONS BAR ========================  -->
              <div class="menu_container"><span class="close_menu">&times;</span>
@@ -527,7 +527,7 @@ __wm.bt(700,27,25,2,"web","http://maitridiagnosticlab.in/","20190609031406",1996
 
             <a href="https://www.facebook.com/maitrilab/" target="_blank" title="Facebook"><i class="fa fa-facebook"></i></a>
             <a href="https://twitter.com/maitriambala" target="_blank" title="Twitter"><i class="fa fa-twitter"></i></a>
-            <a href="https://www.instagram.com/maitri_diagnostic_lab" target="_blank" title="Instagram"><i class="fa fa-instagram"></i></a>
+            <a href="https://www.instagram.com/maitrilab" target="_blank" title="Instagram"><i class="fa fa-instagram"></i></a>
     </p>
 
     

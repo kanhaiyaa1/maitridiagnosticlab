@@ -169,7 +169,7 @@ An Appointment
         
         
         
-         <img src="https://web.archive.org/web/20190610073838im_/http://maitridiagnosticlab.in/wp-content/uploads/2015/09/bone-marrow.png" alt="bone marrow">   
+         <img src="{{asset('maitridiagnosticlab/wp-content/uploads/2015/09/bone-marrow.png')}}" alt="bone marrow">   
 
         
 

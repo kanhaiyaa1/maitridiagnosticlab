@@ -324,7 +324,7 @@ Maitri Diagnostic Lab is a trusted pathology laboratory in Ambala, Haryana, prov
 </section>
 
 
-<section style="background-image: url('https://web.archive.org/web/20190609031406im_/http://maitridiagnosticlab.in/wp-content/uploads/2015/09/Histopathology-.jpg')" class="vc_row wpb_row vc_row-fluid specialize_section_home bgimage bg_vcenter">
+<section style="background-image: url('{{asset('maitridiagnosticlab/wp-content/uploads/2015/09/histopathology.jpg')}}')" class="vc_row wpb_row vc_row-fluid specialize_section_home bgimage bg_vcenter">
     <div class="container">
         <div class="row">
             <div class="wpb_column vc_column_container col-sm-12">
@@ -386,7 +386,7 @@ Maitri Diagnostic Lab is a trusted pathology laboratory in Ambala, Haryana, prov
 
 
     <a href="{{route('bone-marrow')}}" title="Bone Marrow" target="_blank"> 
-        <img src="https://web.archive.org/web/20190609031406im_/http://maitridiagnosticlab.in/wp-content/uploads/2015/09/bone-marrow.png" alt="bone marrow">   
+        <img src="{{asset('maitridiagnosticlab/wp-content/uploads/2015/09/bone-marrow.png')}}" alt="bone marrow">
     </a>
 
   </div>
@@ -1048,7 +1048,7 @@ class="vc_row wpb_row vc_row-fluid secondary_section text-center transparent_fil
     </div>
 </div><!-- vc_grid end -->
 <div class="plethora_button wpb_content_element   text-right ">
-    <a href="https://web.archive.org/web/20190609031406/http://maitridiagnosticlab.in/blog/" class="btn-lg btn btn-secondary with-icon icon-right" title="Our Blog" target=" _blank">
+    <a href="https://maitridiagnosticlab.in/" class="btn-lg btn btn-secondary with-icon icon-right" title="Our Blog" target=" _blank">
 
         
         View All

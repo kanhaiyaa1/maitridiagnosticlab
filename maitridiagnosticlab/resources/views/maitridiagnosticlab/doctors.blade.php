@@ -111,7 +111,7 @@ Ex-Histopathologist, SRL Clinical Reference Lab, Gurgaon</p>
         class="stretchy_wrapper ratio_1-1   bg_vtop" 
         style="background-image: url({{asset('maitridiagnosticlab/wp-content/uploads/2015/11/Dr.-Akshay.jpg')}});"
     >
-      <img alt="Dr. Akshay - Pathology specialist in Ambala" src="https://web.archive.org/web/20190610060359im_/http://maitridiagnosticlab.in/wp-content/uploads/2015/11/Dr.-Akshay.jpg">
+      <img alt="Dr. Akshay - Pathology specialist in Ambala" src="{{asset('maitridiagnosticlab/wp-content/uploads/2015/11/Dr.-Akshay.jpg')}}">
     </div>
 
 </div>

@@ -60,7 +60,7 @@
 
 
 		<a href="{{route('services.histopathology')}}" title="HISTOPATHOLOGY" target="_blank"> 
-			<div class="figure transparent stretchy_wrapper ratio_4-3" style="background-image:url('https://web.archive.org/web/20190610060420im_/http://maitridiagnosticlab.in/wp-content/uploads/2015/09/histopathology.jpg')"></div> 
+			<div class="figure transparent stretchy_wrapper ratio_4-3" style="background-image:url('{{asset('maitridiagnosticlab/wp-content/uploads/2015/09/histopathology.jpg')}}')"></div> 
 	    </a>
 
   </div>
@@ -102,7 +102,7 @@
       <a href="{{route('services.immunohistochemistry')}}" title="" target="_blank"> 
 
         
-         <div class="figure transparent stretchy_wrapper ratio_4-3" style="background-image:url('https://web.archive.org/web/20190610060420im_/http://maitridiagnosticlab.in/wp-content/uploads/2015/09/Immunohistochemistry.jpg')"></div> 
+         <div class="figure transparent stretchy_wrapper ratio_4-3" style="background-image:url('{{asset('maitridiagnosticlab/wp-content/uploads/2015/09/Immunohistochemistry.jpg')}}')"></div> 
         
           
 
@@ -147,7 +147,7 @@
 
 
 		<a href="{{route('services.cytopathology')}}" title="CYTOPATHOLOGY" target="_blank">         
-			<div class="figure transparent stretchy_wrapper ratio_4-3" style="background-image:url('https://web.archive.org/web/20190610060420im_/http://maitridiagnosticlab.in/wp-content/uploads/2015/09/CYTOPATHOLOGY.jpg')"></div> 
+			<div class="figure transparent stretchy_wrapper ratio_4-3" style="background-image:url('{{asset('maitridiagnosticlab/wp-content/uploads/2015/09/CYTOPATHOLOGY.jpg')}}')"></div> 
 		</a>
 
   </div>
@@ -187,7 +187,7 @@
 
 
 		<a href="{{route('services.immunofluorescence')}}" title="IMMUNOFLUORESCENCE" target="_blank"> 
-			<div class="figure  stretchy_wrapper ratio_4-3" style="background-image:url('https://web.archive.org/web/20190610060420im_/http://maitridiagnosticlab.in/wp-content/uploads/2015/09/immunofluorescence.jpg')"></div> 
+			<div class="figure  stretchy_wrapper ratio_4-3" style="background-image:url('{{asset('maitridiagnosticlab/wp-content/uploads/2015/09/immunofluorescence.jpg')}}')"></div> 
 	    </a>
 
   </div>
@@ -229,7 +229,7 @@
       <a href="{{route('services.hematology')}}" title="HEMATOLOGY" target="_blank"> 
 
         
-         <div class="figure  stretchy_wrapper ratio_4-3" style="background-image:url('https://web.archive.org/web/20190610060420im_/http://maitridiagnosticlab.in/wp-content/uploads/2015/09/HEMATOLOGY.jpg')"></div> 
+         <div class="figure  stretchy_wrapper ratio_4-3" style="background-image:url('{{asset('maitridiagnosticlab/wp-content/uploads/2015/09/HEMATOLOGY.jpg')}}')"></div> 
         
           
 
@@ -276,7 +276,7 @@
       <a href="{{route('services.clinical-chemistry')}}" title="CLINICAL CHEMISTRY" target="_blank"> 
 
         
-         <div class="figure transparent stretchy_wrapper ratio_4-3" style="background-image:url('https://web.archive.org/web/20190610060420im_/http://maitridiagnosticlab.in/wp-content/uploads/2015/09/CLINICAL-chemistry.jpg')"></div> 
+         <div class="figure transparent stretchy_wrapper ratio_4-3" style="background-image:url('{{asset('maitridiagnosticlab/wp-content/uploads/2015/09/CLINICAL-chemistry.jpg')}}')"></div> 
         
           
 
@@ -321,7 +321,7 @@
 
 
 		<a href="{{route('services.hormones-and-cancer-markers')}}" title="HORMONES AND CANCER MARKERS" target="_blank"> 
-			<div class="figure transparent stretchy_wrapper ratio_4-3" style="background-image:url('https://web.archive.org/web/20190610060420im_/http://maitridiagnosticlab.in/wp-content/uploads/2015/09/HORMONES-AND-CANCER-MARKERS.jpg')"></div> 
+			<div class="figure transparent stretchy_wrapper ratio_4-3" style="background-image:url('{{asset('maitridiagnosticlab/wp-content/uploads/2015/09/HORMONES-AND-CANCER-MARKERS.jpg')}}')"></div> 
 	    </a>
 
   </div>
@@ -363,7 +363,7 @@
       <a href="{{route('services.clinical-pathology')}}" title="CLINICAL PATHOLOGY" target="_blank"> 
 
         
-         <div class="figure  stretchy_wrapper ratio_4-3" style="background-image:url('https://web.archive.org/web/20190610060420im_/http://maitridiagnosticlab.in/wp-content/uploads/2015/09/CLINICAL-PATHOLOGY.jpg')"></div> 
+         <div class="figure  stretchy_wrapper ratio_4-3" style="background-image:url('{{asset('maitridiagnosticlab/wp-content/uploads/2015/09/CLINICAL-PATHOLOGY.jpg')}}')"></div> 
         
           
 
@@ -410,7 +410,7 @@
       <a href="{{route('services.infectious-disease-serology')}}" title="INFECTIOUS DISEASE SEROLOGY" target="_blank"> 
 
         
-         <div class="figure  stretchy_wrapper ratio_4-3" style="background-image:url('https://web.archive.org/web/20190610060420im_/http://maitridiagnosticlab.in/wp-content/uploads/2015/09/INFECTIOUS-DISEASE-SEROLOGY.jpg')"></div> 
+         <div class="figure  stretchy_wrapper ratio_4-3" style="background-image:url('{{asset('maitridiagnosticlab/wp-content/uploads/2015/09/INFECTIOUS-DISEASE-SEROLOGY.jpg')}}')"></div> 
         
           
 
@@ -468,7 +468,7 @@
 </section>
 
 
-<section style="background-image: url('https://web.archive.org/web/20190610060420im_/http://maitridiagnosticlab.in/wp-content/uploads/2015/09/Histopathology-.jpg')" class="vc_row wpb_row vc_row-fluid bgimage bg_vcenter">
+<section style="background-image: url('{{asset('maitridiagnosticlab/wp-content/uploads/2015/09/histopathology.jpg')}}')" class="vc_row wpb_row vc_row-fluid bgimage bg_vcenter">
 	<div class="container">
 		<div class="row">
             <div class="wpb_column vc_column_container col-sm-12">
@@ -545,7 +545,7 @@
         
         
         
-         <img src="https://web.archive.org/web/20190610060420im_/http://maitridiagnosticlab.in/wp-content/uploads/2015/09/bone-marrow.png" alt="bone marrow">   
+         <img src="{{asset('maitridiagnosticlab/wp-content/uploads/2015/09/bone-marrow.png')}}" alt="bone marrow">   
 
         
 

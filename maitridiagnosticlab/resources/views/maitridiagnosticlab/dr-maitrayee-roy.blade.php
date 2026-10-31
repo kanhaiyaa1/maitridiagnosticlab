@@ -10,6 +10,21 @@
 
 @section('main')
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Physician",
+  "name": "Dr. Maitrayee Roy",
+  "jobTitle": "MD (Pathology - Gold Medal)",
+  "medicalSpecialty": "Pathology",
+  "worksFor": {
+    "@id": "https://maitridiagnosticlab.in/#organization"
+  },
+  "url": "https://maitridiagnosticlab.in/profile/dr-maitrayee-roy",
+  "image": "{{ asset('maitridiagnosticlab/wp-content/uploads/2015/11/Dr.-Maitrayee-.jpg') }}"
+}
+</script>
+
 <div class="main secondary_section" data-colorset="secondary_section">
 <!--    >> START ========================= CONTENT AREA ========================  -->
 <section class="vc_off sidebar_off full_height vertical_center" style="min-height: 249px;"><div class="container"><div class="row">

@@ -10,6 +10,21 @@
 
 @section('main')
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Physician",
+  "name": "Dr. Akshay Bali",
+  "jobTitle": "MD (Pathology)",
+  "medicalSpecialty": "Pathology",
+  "worksFor": {
+    "@id": "https://maitridiagnosticlab.in/#organization"
+  },
+  "url": "https://maitridiagnosticlab.in/profile/dr-akshay-bali",
+  "image": "{{ asset('maitridiagnosticlab/wp-content/uploads/2015/11/Dr.-Akshay.jpg') }}"
+}
+</script>
+
 
 
 <div class="main secondary_section" data-colorset="secondary_section">

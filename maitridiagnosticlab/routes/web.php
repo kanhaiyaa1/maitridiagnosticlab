@@ -57,6 +57,9 @@ Route::get('lft-test-ambala-haryana', function () { return view('maitridiagnosti
 Route::get('pathology-services-ambala', function () { return view('maitridiagnosticlab.pathology-services-ambala'); })->name('pathology-services-ambala');
 Route::get('complete-blood-count-cbc-test-guide', function () { return view('maitridiagnosticlab.complete-blood-count-cbc-test-guide'); })->name('complete-blood-count-cbc-test-guide');
 
+Route::get('privacy-policy', function () { return view('maitridiagnosticlab.privacy-policy'); })->name('privacy-policy');
+Route::get('terms-and-conditions', function () { return view('maitridiagnosticlab.terms-and-conditions'); })->name('terms-and-conditions');
+
 Route::post('contact-submit', [ContactController::class, 'submit'])->middleware('throttle:5,1')->name('contact-submit');
 
 

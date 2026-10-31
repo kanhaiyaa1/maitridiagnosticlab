@@ -611,7 +611,7 @@ __wm.bt(700,27,25,2,"web","http://maitridiagnosticlab.in/","20190609031406",1996
                  <div class="container">
                       <div class="row">
                            <div class="col-sm-6 col-md-6">
-                                © <?= date('Y')?> Maitri Diagnostic Lab. All Rights Reserved                           </div>
+                                © <?= date('Y')?> Maitri Diagnostic Lab. All Rights Reserved &nbsp;|&nbsp; <a href="{{ route('privacy-policy') }}">Privacy Policy</a> &nbsp;|&nbsp; <a href="{{ route('terms-and-conditions') }}">Terms and Conditions</a>                           </div>
                            <div class="col-sm-6 col-md-6 text-right">
                                 Design & Developed By <a href="https://digitalupstairs.com/" target="_blank">Digital Upstairs</a>                           </div>
                       </div>

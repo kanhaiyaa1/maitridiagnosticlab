@@ -163,10 +163,6 @@ Maitri Diagnostic Lab is conveniently located in Ambala, Haryana, and serves pat
 		<a href="https://goo.gl/maps/rgnwaNbmuLmS9hsQ8" target="_blank">get directions</a>
 	</small>
 </p>
-<p>
-	<img src="{{asset('maitridiagnosticlab/wp-content/uploads/2026/11/maitri-diagnostic-lab-exterior.jpg')}}" alt="Maitri Diagnostic Lab building with the Maitri sign, Baldev Nagar, Ambala" width="343" height="360" loading="lazy" style="max-width:100%;height:auto;">
-	<br><small>Maitri Diagnostic Lab, Baldev Nagar, Ambala</small>
-</p>
 </div>
 </div>
 

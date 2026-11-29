@@ -24,10 +24,9 @@
   },
   "url": "https://maitridiagnosticlab.in/profile/dr-maitrayee-roy",
   "image": "{{ asset('maitridiagnosticlab/wp-content/uploads/2015/11/Dr.-Maitrayee-.jpg') }}",
-  "sameAs": [
-    "https://twitter.com/maitriambala",
-    "https://www.facebook.com/maitrilab/",
-    "https://www.instagram.com/maitrilab/"
+  "alumniOf": [
+    {"@type": "EducationalOrganization", "name": "Manipal College of Medical Sciences"},
+    {"@type": "EducationalOrganization", "name": "Jawaharlal Nehru Medical College, Belgaum"}
   ]
 }
 </script>

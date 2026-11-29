@@ -15,7 +15,7 @@
         'addressCountry' => 'IN',
         'latitude' => 30.379753,
         'longitude' => 76.794900,
-        'hasMap' => 'https://goo.gl/maps/rgnwaNbmuLmS9hsQ8',
+        'hasMap' => 'https://www.google.com/maps?cid=8701349023174853295',
         'opens' => '09:00',
         'closes' => '19:00',
         'sameAs' => [

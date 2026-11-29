@@ -28,7 +28,7 @@
     <h1 style="text-align: center;">REQUEST A CALL BACK</h1>
 
 
-        <p>If you’d like to find out more about our Pathology Services at Maitri Diagnostics , or wish to book an appointment, you can request a call back from us. Just fill in our quick enquiry form below.</p>
+        <p>If you’d like to find out more about our Pathology Services at Maitri Diagnostic Lab, or wish to book an appointment, you can request a call back from us. Just fill in our quick enquiry form below.</p>
 </div><div class="vc_row wpb_row vc_inner vc_row-fluid folded_section separator_top separator_bottom">            <div class="wpb_column vc_column_container col-sm-12 dark_section transparent_film boxed_plus same_height_col sep_triangular_downhill_top sep_triangular_downhill_bottom" style="border-color: rgba(0, 0, 0, 0); height: auto; min-height: 409px; margin-bottom: 80px;"><div class="separator_top" style="border-left-width: 1086px;"><div></div></div>
                 <div class="wpb_wrapper">
 <div class="vc_empty_space" style="height: 32px"><span class="vc_empty_space_inner"></span></div>

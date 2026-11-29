@@ -26,7 +26,7 @@
 <div class="head_panel">
 
 	<div id="map" class="map" style="height: 132px; position: relative; overflow: hidden;">
-		<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3441.9707637889164!2d76.79196667544895!3d30.38018807475619!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fc868c8fafa4d%3A0x78c166d5b90782af!2sMaitri%20Diagnostic%20Lab!5e0!3m2!1sen!2sin!4v1685033965278!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+		<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3441.993097298693!2d76.79223907542897!3d30.37955390261596!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fc868c8fafa4d%3A0x78c166d5b90782af!2sMaitri%20Diagnostic%20Lab!5e0!3m2!1sen!2sin!4v1795949977450!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 	</div>
 
 	<div class="hgroup" style="height: 132px;">
@@ -142,7 +142,7 @@ Maitri Diagnostic Lab is conveniently located in Ambala, Haryana, and serves pat
 
 <p>
 	<strong>
-		<a href="tel:918708920805" target="_blank">(+91) 087089 20805</a>
+		<a href="tel:918708920805" target="_blank">(+91) 87089 20805</a>
 	</strong>
 </p>
 
@@ -160,7 +160,7 @@ Maitri Diagnostic Lab is conveniently located in Ambala, Haryana, and serves pat
 <p>
 
 	<small>
-		<a href="https://goo.gl/maps/rgnwaNbmuLmS9hsQ8" target="_blank">get directions</a>
+		<a href="https://www.google.com/maps?cid=8701349023174853295" target="_blank">get directions</a>
 	</small>
 </p>
 </div>

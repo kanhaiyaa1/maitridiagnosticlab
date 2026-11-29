@@ -24,10 +24,9 @@
   },
   "url": "https://maitridiagnosticlab.in/profile/dr-akshay-bali",
   "image": "{{ asset('maitridiagnosticlab/wp-content/uploads/2015/11/Dr.-Akshay.jpg') }}",
-  "sameAs": [
-    "https://twitter.com/maitriambala",
-    "https://www.facebook.com/maitrilab/",
-    "https://www.instagram.com/maitrilab/"
+  "alumniOf": [
+    {"@type": "EducationalOrganization", "name": "Vinayaka Mission’s Medical College"},
+    {"@type": "EducationalOrganization", "name": "Jawaharlal Nehru Medical College"}
   ]
 }
 </script>

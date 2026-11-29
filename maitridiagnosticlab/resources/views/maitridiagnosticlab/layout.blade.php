@@ -81,13 +81,8 @@ img.emoji {
 
 
 
-<link rel="https://api.w.org/" href="http://maitridiagnosticlab.in/wp-json/"/>
-<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://maitridiagnosticlab.in/xmlrpc.php?rsd"/>
-<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://maitridiagnosticlab.in/wp-includes/wlwmanifest.xml"/> 
 <!-- <meta name="generator" content="WordPress 4.7.13"/> -->
 <link rel="shortlink" href="{{route('home')}}"/>
-<!-- <link rel="alternate" type="application/json+oembed" href="http://maitridiagnosticlab.in/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fmaitridiagnosticlab.in%2F"/> -->
-<!-- <link rel="alternate" type="text/xml+oembed" href="http://maitridiagnosticlab.in/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fmaitridiagnosticlab.in%2F&amp;format=xml"/> -->
 <!-- <meta name="generator" content="Powered by Visual Composer - drag and drop page builder for WordPress."/> -->
 <!--[if lte IE 9]><link rel="stylesheet" type="text/css" href="http://maitridiagnosticlab.in/wp-content/plugins/js_composer/assets/css/vc_lte_ie9.min.css" media="screen"><![endif]--><!--[if IE  8]><link rel="stylesheet" type="text/css" href="http://maitridiagnosticlab.in/wp-content/plugins/js_composer/assets/css/vc-ie8.min.css" media="screen"><![endif]-->
 <link rel="icon" href="{{asset('maitridiagnosticlab/wp-content/uploads/2017/01/pathology-lab-maitri.gif')}}" sizes="32x32"/>
@@ -275,7 +270,7 @@ img.emoji {
 
         <h4> Maitri Diagnostic Lab </h4>
 
-        <p>Maitri Diagnostic is a pathology laboratory in Ambala City, Haryana, India promising not just state-of-the-art (FDA approved) equipments but more importantly involvement of very passionate and extensively trained Pathologists duo in every step of lab operations. </p>
+        <p>Maitri Diagnostic Lab is a pathology laboratory in Ambala City, Haryana, India. Both pathologists, Dr. Maitrayee Roy and Dr. Akshay Bali, are involved in lab operations.</p>
 
 
         <p class="contact_detail"><i class="fa fa-phone"></i><span> <a href="tel:918708920805">(+91) 87089 20805</span></a></p>
@@ -289,12 +284,12 @@ img.emoji {
     
     <p class="contact_detail">
         
-        <a href="https://goo.gl/maps/rgnwaNbmuLmS9hsQ8" target="_blank">
+        <a href="https://www.google.com/maps?cid=8701349023174853295" target="_blank">
             <i class="fa fa-location-arrow"></i>
         </a>
         
         <span>
-            Maitri Diagnostic Lab, next to DPGC, near MRF SHOWROOM, Baldev Nagar Camp, Ram Nagar, Ambala, Haryana 134007 
+            Maitri Diagnostic Lab, Next to DPGC, Near MRF Showroom, Baldev Nagar Camp, Ram Nagar, Ambala, Haryana 134007 
         </span>
         
     </p>
@@ -302,12 +297,12 @@ img.emoji {
     
     <p class="contact_detail">
         
-        <a href="https://goo.gl/maps/rgnwaNbmuLmS9hsQ8" target="_blank">
+        <a href="https://www.google.com/maps?cid=8701349023174853295" target="_blank">
             <i class="fa fa-map-marker" aria-hidden="true"></i>
         </a>
         
         <span>
-            <a href="https://goo.gl/maps/rgnwaNbmuLmS9hsQ8" target="_blank">
+            <a href="https://www.google.com/maps?cid=8701349023174853295" target="_blank">
                 View Maitri Diagnostic Lab on Maps 
                 <span class="fa fa-external-link" aria-hidden="true" style="line-height: 2px;"></span>
             </a>

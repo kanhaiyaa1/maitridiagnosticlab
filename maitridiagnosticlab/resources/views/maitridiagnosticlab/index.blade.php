@@ -6,7 +6,7 @@
 
 @section('main')
 
-@include('maitridiagnosticlab.partials.business-schema', ['showRating' => true])
+@include('maitridiagnosticlab.partials.business-schema', ['showRating' => false])
 
 <script type="application/ld+json">
 {
@@ -475,7 +475,7 @@ Maitri Diagnostic Lab is a trusted pathology laboratory in Ambala, Haryana, prov
                 <header class="vc_cta3-content-header">
                     <h2>Book an Appointment with one of our consultant</h2>                                 </header>
                 <p>For more details call us: <a href="tel:918708920805" target="_blank">87089 20805</a></p>
-<p>Visit Us: <strong>Bali Clinic, Baldev Nagar, Ambala City, Ambala, Haryana 134007</strong></p>
+<p>Visit Us: <strong>Next to DPGC, Near MRF Showroom, Baldev Nagar Camp, Ram Nagar, Ambala, Haryana 134007</strong></p>
             </div>
                         <div class="vc_cta3-actions">
                             <div class="vc_btn3-container  wpb_animate_when_almost_visible wpb_right-to-left vc_btn3-inline">

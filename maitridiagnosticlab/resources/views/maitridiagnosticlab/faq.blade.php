@@ -85,11 +85,11 @@
 </div>
 <div id="1447064412741-3e356338-032d" class="vc_toggle vc_toggle_default vc_toggle_color_default  vc_toggle_size_md">
 	<div class="vc_toggle_title"><h4>Where is Maitri Diagnostic Lab located in Ambala?</h4><i class="vc_toggle_icon"></i></div>
-	<div class="vc_toggle_content"><p>Maitri Diagnostic Lab is situated in Bali Clinic, Baldev Nagar, Ambala City, Ambala, Haryana.</p>
+	<div class="vc_toggle_content"><p>Maitri Diagnostic Lab is situated next to DPGC, near MRF Showroom, Baldev Nagar Camp, Ram Nagar, Ambala, Haryana 134007.</p>
 
 <p>
   In this modern time, best way to reach Maitri Diagnostic Lab is by reaching through 
-  <a href="https://goo.gl/maps/u5TTV7MZWhPGMfhJ8" target="_blank">google map direction</a>.
+  <a href="https://www.google.com/maps?cid=8701349023174853295" target="_blank">google map direction</a>.
 </p>
 
 </div>
@@ -268,7 +268,7 @@
       "name": "Where is Maitri Diagnostic Lab located in Ambala?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Maitri Diagnostic Lab is situated in Bali Clinic, Baldev Nagar, Ambala City, Ambala, Haryana. In this modern time, best way to reach Maitri Diagnostic Lab is by reaching through google map direction."
+        "text": "Maitri Diagnostic Lab is situated next to DPGC, near MRF Showroom, Baldev Nagar Camp, Ram Nagar, Ambala, Haryana 134007. In this modern time, best way to reach Maitri Diagnostic Lab is by reaching through google map direction."
       }
     },
     {

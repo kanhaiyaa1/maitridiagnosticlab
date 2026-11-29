@@ -69,7 +69,7 @@ Maitri Diagnostic Lab is a trusted pathology and diagnostic laboratory based in 
 </p>
 
 <p>
-Our laboratory is led by experienced and extensively trained pathologists who are personally involved in every critical step of testing — from sample evaluation to final reporting — ensuring reliable and clinically meaningful results.
+Our laboratory is led by two MD pathologists, Dr. Maitrayee Roy and Dr. Akshay Bali, who are involved in lab operations.
 </p>
 
 
@@ -113,7 +113,6 @@ Our laboratory is led by experienced and extensively trained pathologists who ar
     <h2>Key Specialties and Services</h2>
 
 
-        <p>We constantly invest in high-end equipment</p>
 </div>
                 </div>
             </div>

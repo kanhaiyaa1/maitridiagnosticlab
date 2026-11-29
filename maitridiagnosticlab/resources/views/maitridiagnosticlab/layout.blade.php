@@ -424,7 +424,9 @@ jQuery(function($) {
         $headPanelSliderOwlCarousel.find(".active .item .container .caption .inner").removeClass("hide pause_animation");
     })
 });
-</script></body>
+</script>
+@include('maitridiagnosticlab.partials.mobile-contact-bar')
+</body>
 </html>
 
 

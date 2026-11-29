@@ -30,7 +30,7 @@
 <meta property="og:description" content="@yield('meta_description', 'Trusted diagnostic and pathology lab in Ambala')">
 <meta property="og:url" content="{{ url()->current() }}">
 <meta property="og:site_name" content="Maitri Diagnostic Lab">
-<meta property="og:image" content="@yield('og_image', asset('maitridiagnosticlab/wp-content/uploads/2017/01/Maitri-Diagnostics.png'))">
+<meta property="og:image" content="@yield('og_image', asset('maitridiagnosticlab/wp-content/uploads/2026/11/maitri-diagnostic-lab-share-1200x630.jpg'))">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 
@@ -38,7 +38,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="@yield('title')">
 <meta name="twitter:description" content="@yield('meta_description')">
-<meta name="twitter:image" content="@yield('og_image', asset('maitridiagnosticlab/wp-content/uploads/2017/01/Maitri-Diagnostics.png'))">
+<meta name="twitter:image" content="@yield('og_image', asset('maitridiagnosticlab/wp-content/uploads/2026/11/maitri-diagnostic-lab-share-1200x630.jpg'))">
 
 <!-- Language & Keywords -->
 <meta name="language" content="English">
@@ -115,63 +115,31 @@ img.emoji {
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "MedicalBusiness",
+  "@type": "Organization",
   "@id": "https://maitridiagnosticlab.in/#organization",
   "name": "Maitri Diagnostic Lab",
-  "image": "https://maitridiagnosticlab.in/maitridiagnosticlab/wp-content/uploads/2017/01/Maitri-Diagnostics.png",
-  "url": "https://maitridiagnosticlab.in/",
-  "telephone": "+91-8708920805",
-  "email": "aks23bali@gmail.com",
-  "priceRange": "₹₹",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Next to DPGC, Near MRF Showroom, Baldev Nagar Camp, Ram Nagar",
-    "addressLocality": "Ambala",
-    "addressRegion": "Haryana",
-    "postalCode": "134007",
-    "addressCountry": "IN"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 30.379753,
-    "longitude": 76.794900
-  },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-    "opens": "09:00",
-    "closes": "19:00"
-  },
-  "sameAs": [
-    "https://www.facebook.com/maitrilab/",
-    "https://twitter.com/maitriambala",
-    "https://www.instagram.com/maitrilab",
-    "https://share.google/T9geS4lTEjrTDsCCl"
-  ],
-  "medicalSpecialty": [
-    "Pathology",
-    "Hematology",
-    "Clinical Chemistry",
-    "Immunohistochemistry",
-    "Histopathology"
-  ]
+  "url": "https://maitridiagnosticlab.in/"
 }
 </script>
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://maitridiagnosticlab.in/"
+@php
+    // Breadcrumbs are optional and set per page: @section('breadcrumbs', 'route.name=Label;route.name=Label')
+    // listed parent-first, current page last. "Home" is added automatically as position 1.
+    // A page that sets none (e.g. the home page) emits no BreadcrumbList.
+    $breadcrumbSpec = trim($__env->yieldContent('breadcrumbs'));
+@endphp
+@if($breadcrumbSpec !== '')
+@php
+    $breadcrumbItems = [['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => 'https://maitridiagnosticlab.in/']];
+    foreach (explode(';', $breadcrumbSpec) as $crumb) {
+        [$crumbRoute, $crumbName] = array_pad(explode('=', trim($crumb), 2), 2, '');
+        $breadcrumbItems[] = ['@type' => 'ListItem', 'position' => count($breadcrumbItems) + 1, 'name' => trim($crumbName), 'item' => 'https://maitridiagnosticlab.in/' . ltrim(route(trim($crumbRoute), [], false), '/')];
     }
-  ]
-}
+@endphp
+<script type="application/ld+json">
+{!! json_encode(['@context' => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => $breadcrumbItems], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) !!}
 </script>
+@endif
 
 <meta name="google-site-verification" content="nFSUL-_jrFcmXMnlQd_JjClrexKlU9XfIbtyaTccF0o" />
 </head>

@@ -1,4 +1,5 @@
 @extends('maitridiagnosticlab/layout')
+@section('breadcrumbs','specialities=Specialities')
 
 
 @section('title','Histopathology and Bone Marrow Specialist lab in Ambala - Maitri')

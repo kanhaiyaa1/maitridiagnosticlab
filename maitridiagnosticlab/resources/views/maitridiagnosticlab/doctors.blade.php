@@ -1,10 +1,11 @@
 @extends('maitridiagnosticlab/layout')
+@section('breadcrumbs','doctors=Doctors')
 
 
 @section('title','Pathology Doctors in Ambala, GOLD Medalist Pathology Lab - Maitri')
 @section('meta_title','Pathology Doctors in Ambala, GOLD Medalist Pathology Lab - Maitri')
-@section('meta_description','Maitri Diagnostic Lab: the best Pathology lab in Ambala City, the clinic has GOLD Medalist Pathologist gives ever best test report to everyone.')
-@section('meta_keywords','Maitri Diagnostic Lab: the best Pathology lab in Ambala City, the clinic has GOLD Medalist Pathologist gives ever best test report to everyone.')
+@section('meta_description','Meet the pathologists at Maitri Diagnostic Lab in Ambala: Dr. Maitrayee Roy and Dr. Akshay Bali, both MD (Pathology), overseeing testing and reporting at the lab.')
+@section('meta_keywords','Doctors at Maitri Diagnostic Lab, Dr. Maitrayee Roy, Dr. Akshay Bali, pathologist Ambala')
 
 
 

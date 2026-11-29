@@ -1,4 +1,5 @@
 @extends('maitridiagnosticlab/layout')
+@section('breadcrumbs','appointment-booking=Appointment Booking')
 
 
 @section('title','Online Appointment for Blood Test in Ambala, Maitri Diagnostic Lab')

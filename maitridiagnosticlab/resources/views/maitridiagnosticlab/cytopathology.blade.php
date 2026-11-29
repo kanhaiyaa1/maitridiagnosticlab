@@ -1,4 +1,5 @@
 @extends('maitridiagnosticlab/layout')
+@section('breadcrumbs','services=Services;services.cytopathology=Cytopathology')
 
 
 @section('title','Cytopathology Laboratory Tests | Maitri Diagnostic Lab')

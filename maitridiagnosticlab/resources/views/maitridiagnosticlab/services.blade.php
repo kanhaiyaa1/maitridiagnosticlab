@@ -1,14 +1,25 @@
 @extends('maitridiagnosticlab/layout')
+@section('breadcrumbs','services=Services')
 
 
-@section('title','Services - Maitri Diagnostic Lab: Best Pathology Lab in Ambala City, Nearby')
-@section('meta_title','Services - Maitri Diagnostic Lab: Best Pathology Lab in Ambala City, Nearby')
+@section('title','Pathology Lab Ambala | Diagnostic Services Ambala - Maitri')
+@section('meta_title','Pathology Lab Ambala | Diagnostic Services Ambala - Maitri')
 @section('meta_description','Services - Top Pathology Lab in Ambala city, A Gold Medalist Diagnostic centre gives a genuine blood test reports to patients. The clinic is nearby Amabala Cantt.')
-@section('meta_keywords','Services - Maitri Diagnostic Lab: Best Pathology Lab in Ambala City, Nearby')
+@section('meta_keywords','pathology lab Ambala, diagnostic services Ambala, Maitri Diagnostic Lab, blood tests Ambala, pathology services Ambala City')
 
 
 
 @section('main')
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Services - Maitri Diagnostic Lab",
+    "url": "https://maitridiagnosticlab.in/services",
+    "about": { "@id": "https://maitridiagnosticlab.in/#organization" }
+}
+</script>
 
 
 
@@ -589,7 +600,29 @@
 		</div>
 	</div>
 </section>
-      
+
+<section class="vc_row wpb_row vc_row-fluid">
+    <div class="container">
+        <div class="row">
+            <div class="wpb_column vc_column_container col-sm-12">
+                <div class="wpb_wrapper">
+<h2>Popular Tests</h2>
+<ul>
+<li><a href="{{ route('vitamin-d-test-ambala-haryana') }}">Vitamin D Test</a></li>
+<li><a href="{{ route('vitamin-b12-test-ambala-haryana') }}">Vitamin B12 Test</a></li>
+<li><a href="{{ route('hba1c-test-ambala-haryana') }}">HbA1c Test</a></li>
+<li><a href="{{ route('lipid-profile-test-ambala-haryana') }}">Lipid Profile Test</a></li>
+<li><a href="{{ route('kidney-function-test-kft-ambala-haryana') }}">Kidney Function Test (KFT)</a></li>
+<li><a href="{{ route('cbc-test-ambala-haryana') }}">CBC Test</a></li>
+<li><a href="{{ route('lft-test-ambala-haryana') }}">LFT Test</a></li>
+<li><a href="{{ route('thyroid-test-ambala-haryana') }}">Thyroid Test</a></li>
+</ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
       <div id="new_comment">
       <div class="container">        <div class="new_comment">
                     </div>

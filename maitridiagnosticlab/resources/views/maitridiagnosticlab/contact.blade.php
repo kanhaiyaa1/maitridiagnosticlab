@@ -1,4 +1,5 @@
 @extends('maitridiagnosticlab/layout')
+@section('breadcrumbs','contact=Contact Us')
 
 
 @section('title','Contact Maitri Diagnostic Lab in Ambala | Address, Phone & Directions')
@@ -10,6 +11,17 @@
 
 @section('main')
 
+@include('maitridiagnosticlab.partials.business-schema', ['showRating' => false])
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact Maitri Diagnostic Lab in Ambala | Address, Phone & Directions",
+    "url": "https://maitridiagnosticlab.in/contact-us",
+    "about": { "@id": "https://maitridiagnosticlab.in/#organization" }
+}
+</script>
 
 <div class="head_panel">
 
@@ -151,6 +163,10 @@ Maitri Diagnostic Lab is conveniently located in Ambala, Haryana, and serves pat
 		<a href="https://goo.gl/maps/rgnwaNbmuLmS9hsQ8" target="_blank">get directions</a>
 	</small>
 </p>
+<p>
+	<img src="{{asset('maitridiagnosticlab/wp-content/uploads/2026/11/maitri-diagnostic-lab-exterior.jpg')}}" alt="Maitri Diagnostic Lab building with the Maitri sign, Baldev Nagar, Ambala" width="343" height="360" loading="lazy" style="max-width:100%;height:auto;">
+	<br><small>Maitri Diagnostic Lab, Baldev Nagar, Ambala</small>
+</p>
 </div>
 </div>
 
@@ -172,6 +188,7 @@ Maitri Diagnostic Lab is conveniently located in Ambala, Haryana, and serves pat
 	<div class="wpb_text_column wpb_content_element ">
 		<div class="wpb_wrapper">
 			<p>9AM – 7PM &nbsp;on all days</p>
+			<p><a href="https://share.google/T9geS4lTEjrTDsCCl" target="_blank" style="color: inherit;">&#11088; Rated 4.5 on Google (18 reviews)</a></p>
 
 		</div>
 	</div>

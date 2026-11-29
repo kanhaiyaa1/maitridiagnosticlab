@@ -24,6 +24,7 @@ class ContactFormMail extends Mailable
     {
         return new Envelope(
             subject: 'Form Submission On maitridiagnosticlab.in',
+            replyTo: [$this->data['email']],
         );
     }
 

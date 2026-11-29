@@ -1,4 +1,5 @@
 @extends('maitridiagnosticlab/layout')
+@section('breadcrumbs','terms-and-conditions=Terms and Conditions')
 
 @section('title', 'Terms and Conditions | Maitri Diagnostic Lab, Ambala')
 

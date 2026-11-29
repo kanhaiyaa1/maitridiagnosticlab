@@ -1,8 +1,9 @@
 @extends('maitridiagnosticlab/layout')
+@section('breadcrumbs','services=Services;services.histopathology=Histopathology')
 
 
 @section('title','Histopathology Laboratory Tests Ambala | Maitri Diagnostic Lab')
-@section('meta_description','Expert histopathology laboratory tests in Ambala. Maitri Diagnostic Lab offers microscopic tissue evaluation by certified pathologists for accurate disease diagnosis.')
+@section('meta_description','Expert histopathology laboratory tests in Ambala. Maitri Diagnostic Lab offers microscopic tissue evaluation by experienced pathologists for accurate disease diagnosis.')
 @section('og_image', asset('maitridiagnosticlab/wp-content/uploads/2015/10/Histopathology-revised.jpg'))
 
 

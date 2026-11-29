@@ -1,4 +1,5 @@
 @extends('maitridiagnosticlab/layout')
+@section('breadcrumbs','doctors=Doctors;profile.dr-maitrayee-roy=Dr. Maitrayee Roy')
 
 
 @section('title','Dr. Maitrayee Roy - Maitri')
@@ -14,6 +15,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Physician",
+  "@id": "https://maitridiagnosticlab.in/profile/dr-maitrayee-roy#physician",
   "name": "Dr. Maitrayee Roy",
   "jobTitle": "MD (Pathology - Gold Medal)",
   "medicalSpecialty": "Pathology",
@@ -21,7 +23,12 @@
     "@id": "https://maitridiagnosticlab.in/#organization"
   },
   "url": "https://maitridiagnosticlab.in/profile/dr-maitrayee-roy",
-  "image": "{{ asset('maitridiagnosticlab/wp-content/uploads/2015/11/Dr.-Maitrayee-.jpg') }}"
+  "image": "{{ asset('maitridiagnosticlab/wp-content/uploads/2015/11/Dr.-Maitrayee-.jpg') }}",
+  "sameAs": [
+    "https://twitter.com/maitriambala",
+    "https://www.facebook.com/maitrilab/",
+    "https://www.instagram.com/maitrilab/"
+  ]
 }
 </script>
 

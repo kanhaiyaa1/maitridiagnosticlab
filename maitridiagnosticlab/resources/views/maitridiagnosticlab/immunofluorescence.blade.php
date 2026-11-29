@@ -1,4 +1,5 @@
 @extends('maitridiagnosticlab/layout')
+@section('breadcrumbs','services=Services;services.immunofluorescence=Immunofluorescence')
 
 
 @section('title','Immunofluorescence Laboratory Tests | Maitri Diagnostic Lab')

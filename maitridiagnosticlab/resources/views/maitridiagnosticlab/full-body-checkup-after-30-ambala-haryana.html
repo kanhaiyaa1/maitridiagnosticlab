@@ -344,46 +344,28 @@
     </style>
     
     <!-- JSON-LD Structured Data - Medical Business -->
+    <!-- Lightweight reference to the master business entity (defined in full on home/about/contact) -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "MedicalBusiness",
-        "name": "Maitri Diagnostic Lab",
-        "image": "https://maitridiagnosticlab.in/images/logo.png",
+        "@type": "Organization",
         "@id": "https://maitridiagnosticlab.in/#organization",
-        "url": "https://maitridiagnosticlab.in",
-        "telephone": "+918708920805",
-        "email": "aks23bali@gmail.com",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Next to DPGC, near MRF SHOWROOM, Baldev Nagar Camp, Ram Nagar",
-            "addressLocality": "Ambala",
-            "addressRegion": "Haryana",
-            "postalCode": "134007",
-            "addressCountry": "IN"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 30.379753,
-            "longitude": 76.794900
-        },
-        "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-            "opens": "09:00",
-            "closes": "19:00"
-        },
-        "sameAs": [
-            "https://www.facebook.com/maitrilab/",
-            "https://twitter.com/maitriambala",
-            "https://www.instagram.com/maitrilab/"
-        ],
-        "medicalSpecialty": ["Preventive Medicine", "Pathology", "Diagnostic Testing"],
-        "priceRange": "$$",
-        "paymentAccepted": "Cash, Card, UPI"
+        "name": "Maitri Diagnostic Lab",
+        "url": "https://maitridiagnosticlab.in/"
     }
     </script>
-    
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        "name": "Full Body Checkup After 30 in Ambala, Haryana - Doctor Recommended",
+        "url": "https://maitridiagnosticlab.in/full-body-checkup-after-30-ambala-haryana",
+        "description": "Comprehensive health screening package for individuals over 30 years including blood tests, organ function tests, and preventive health screening in Ambala, Haryana",
+        "isPartOf": { "@id": "https://maitridiagnosticlab.in/#organization" }
+    }
+    </script>
+
     <!-- JSON-LD Structured Data - Medical Test Package -->
     <script type="application/ld+json">
     {
@@ -394,10 +376,11 @@
         "relevantSpecialty": {
             "@type": "MedicalSpecialty",
             "name": "Preventive Medicine"
-        }
+        },
+        "provider": { "@id": "https://maitridiagnosticlab.in/#organization" }
     }
     </script>
-    
+
     <!-- JSON-LD Structured Data - FAQ Page -->
     <script type="application/ld+json">
     {
@@ -409,7 +392,7 @@
                 "name": "Why is a full body checkup important after 30?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "After 30, your body undergoes various metabolic changes and the risk of lifestyle diseases increases. A full body checkup helps detect early signs of diabetes, heart disease, thyroid disorders, vitamin deficiencies, and other health issues before they become serious. Early detection through preventive health screening at Maitri Diagnostic Lab in Ambala can save lives and reduce treatment costs."
+                    "text": "After 30, your body undergoes various metabolic changes and the risk of lifestyle diseases increases. A full body checkup helps detect early signs of diabetes, heart disease, thyroid disorders, vitamin deficiencies, and other health issues before they become serious. Early detection through preventive health screening at Maitri Diagnostic Lab in Ambala can save lives and reduce treatment costs significantly."
                 }
             },
             {
@@ -417,7 +400,7 @@
                 "name": "What tests are included in a full body checkup after 30 in Ambala?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "At Maitri Diagnostic Lab in Ambala, our full body checkup for 30+ includes Complete Blood Count (CBC), Lipid Profile, Liver Function Test, Kidney Function Test, Thyroid Profile, Blood Sugar levels (Fasting & PP), Vitamin D & B12, Urine Routine, ECG, and more. We offer comprehensive packages tailored for your age and health needs."
+                    "text": "At Maitri Diagnostic Lab in Ambala, our full body checkup for 30+ includes Complete Blood Count (CBC), Lipid Profile, Liver Function Test, Kidney Function Test, Thyroid Profile, Blood Sugar levels (Fasting & PP), Vitamin D & B12, Urine Routine, ECG, and more. We offer comprehensive packages tailored for your age and health needs in Haryana."
                 }
             },
             {
@@ -425,7 +408,7 @@
                 "name": "Is fasting required for full body checkup?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes, for most full body checkup packages at Maitri Diagnostic Lab in Ambala, we recommend 10-12 hours of fasting before the blood sample collection. You can drink water during the fasting period. Our team will provide you with specific instructions when you book your appointment."
+                    "text": "Yes, for most full body checkup packages at Maitri Diagnostic Lab in Ambala, we recommend 10-12 hours of fasting before the blood sample collection. You can drink water during the fasting period. Avoid smoking, chewing gum, or any food intake. Our team will provide you with specific instructions when you book your appointment for your health checkup in Ambala."
                 }
             },
             {
@@ -441,7 +424,7 @@
                 "name": "What is the cost of full body checkup after 30 in Ambala?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Maitri Diagnostic Lab offers affordable full body checkup packages in Ambala starting from competitive prices. The cost varies based on the tests included. We have Basic, Comprehensive, and Premium packages designed for different needs. Contact us at +918708920805 for current pricing and special offers."
+                    "text": "Maitri Diagnostic Lab offers affordable and competitive full body checkup packages in Ambala, Haryana. The cost varies based on the tests included. We have Basic, Comprehensive, and Premium packages designed for different needs and budgets. Contact us at +91-8708920805 or email aks23bali@gmail.com for current pricing, special offers, and package details specific to Ambala."
                 }
             },
             {
@@ -449,7 +432,7 @@
                 "name": "Where do I go for a full body checkup in Ambala?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Samples for the full body checkup are collected at our lab at Baldev Nagar, Ambala. Book online or call +918708920805 for a convenient slot."
+                    "text": "Samples for the full body checkup are collected at our lab at Baldev Nagar, Ambala. Book online at maitridiagnosticlab.in/appointment-booking or call +91-8708920805 for a convenient slot."
                 }
             },
             {
@@ -457,7 +440,7 @@
                 "name": "How often should I get a full body checkup after 30?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Doctors recommend getting a comprehensive full body checkup annually after age 30. If you have existing health conditions, family history of diseases, or risk factors, you may need more frequent checkups. Consult with our pathologists at Maitri Diagnostic Lab in Ambala for personalized recommendations."
+                    "text": "Doctors recommend getting a comprehensive full body checkup annually after age 30. If you have existing health conditions, family history of diseases like diabetes or heart disease, or risk factors like obesity or smoking, you may need more frequent checkups every 6 months. Consult with our expert pathologists at Maitri Diagnostic Lab in Ambala for personalized recommendations based on your health status and lifestyle."
                 }
             },
             {
@@ -465,7 +448,7 @@
                 "name": "Can women get specialized checkup packages at your lab in Ambala?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes, Maitri Diagnostic Lab in Ambala offers specialized women's health checkup packages that include additional tests like hormone panels, iron studies, bone density markers, and reproductive health screening. These packages are specifically designed for women over 30 considering their unique health needs."
+                    "text": "Yes, Maitri Diagnostic Lab in Ambala, Haryana offers specialized women's health checkup packages that include additional tests like hormone panels (FSH, LH, Prolactin), iron studies, bone density markers, reproductive health screening, and breast cancer markers. These packages are specifically designed for women over 30 considering their unique health needs. We also offer pregnancy-specific health checkup packages for expectant mothers in Ambala."
                 }
             }
         ]
@@ -487,8 +470,8 @@
             {
                 "@type": "ListItem",
                 "position": 2,
-                "name": "Health Packages",
-                "item": "https://maitridiagnosticlab.in/health-packages"
+                "name": "Tests",
+                "item": "https://maitridiagnosticlab.in/test-list"
             },
             {
                 "@type": "ListItem",
@@ -496,382 +479,6 @@
                 "name": "Full Body Checkup After 30 Ambala",
                 "item": "https://maitridiagnosticlab.in/full-body-checkup-after-30-ambala-haryana"
             }
-        ]
-    }
-    </script>
-
-    <!-- JSON-LD Structured Data - Organization -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Maitri Diagnostic Lab",
-        "url": "https://maitridiagnosticlab.in",
-        "logo": "https://maitridiagnosticlab.in/images/logo.png",
-        "contactPoint": {
-            "@type": "ContactPoint",
-            "telephone": "+918708920805",
-            "contactType": "customer service",
-            "email": "aks23bali@gmail.com",
-            "areaServed": "IN",
-            "availableLanguage": ["English", "Hindi"]
-        },
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Next to DPGC, near MRF SHOWROOM, Baldev Nagar Camp",
-            "addressLocality": "Ambala",
-            "addressRegion": "Haryana",
-            "postalCode": "134007",
-            "addressCountry": "IN"
-        },
-        "founder": [
-            {
-                "@type": "Person",
-                "name": "Dr. Akshay Bali",
-                "jobTitle": "Chief Pathologist"
-            },
-            {
-                "@type": "Person",
-                "name": "Dr. Maitrayee Roy",
-                "jobTitle": "Senior Pathologist"
-            }
-        ],
-        "numberOfEmployees": {
-            "@type": "QuantitativeValue",
-            "value": "20"
-        }
-    }
-    </script>
-
-    <!-- JSON-LD Structured Data - Local Business -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "LocalBusiness",
-        "name": "Maitri Diagnostic Lab",
-        "image": "https://maitridiagnosticlab.in/images/lab.jpg",
-        "@id": "https://maitridiagnosticlab.in/#organization",
-        "url": "https://maitridiagnosticlab.in",
-        "telephone": "+918708920805",
-        "priceRange": "$$",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Next to DPGC, near MRF SHOWROOM, Baldev Nagar Camp",
-            "addressLocality": "Ambala",
-            "addressRegion": "HR",
-            "postalCode": "134007",
-            "addressCountry": "IN"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 30.379753,
-            "longitude": 76.794900
-        },
-        "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-            "opens": "09:00",
-            "closes": "19:00"
-        },
-        "sameAs": [
-            "https://www.facebook.com/maitrilab/",
-            "https://twitter.com/maitriambala",
-            "https://www.instagram.com/maitrilab/",
-            "https://maps.app.goo.gl/1J6HcofYVNdSdNyz8"
-        ]
-    }
-    </script>
-
-    <!-- JSON-LD Structured Data - Physician Dr. Akshay Bali -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Physician",
-        "name": "Dr. Akshay Bali",
-        "medicalSpecialty": ["Pathology", "Clinical Laboratory Medicine"],
-        "worksFor": {
-            "@type": "MedicalBusiness",
-            "name": "Maitri Diagnostic Lab"
-        },
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Ambala",
-            "addressRegion": "Haryana",
-            "addressCountry": "IN"
-        },
-        "alumniOf": {
-            "@type": "EducationalOrganization",
-            "name": "Medical College"
-        }
-    }
-    </script>
-
-    <!-- JSON-LD Structured Data - Physician Dr. Maitrayee Roy -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Physician",
-        "name": "Dr. Maitrayee Roy",
-        "medicalSpecialty": ["Pathology", "Clinical Laboratory Medicine"],
-        "worksFor": {
-            "@type": "MedicalBusiness",
-            "name": "Maitri Diagnostic Lab"
-        },
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Ambala",
-            "addressRegion": "Haryana",
-            "addressCountry": "IN"
-        }
-    }
-    </script>
-
-    <!-- JSON-LD Structured Data - Service Offering -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Service",
-        "serviceType": "Full Body Health Checkup",
-        "provider": {
-            "@type": "MedicalBusiness",
-            "name": "Maitri Diagnostic Lab",
-            "address": {
-                "@type": "PostalAddress",
-                "addressLocality": "Ambala",
-                "addressRegion": "Haryana",
-                "addressCountry": "IN"
-            }
-        },
-        "areaServed": {
-            "@type": "City",
-            "name": "Ambala"
-        },
-        "offers": {
-            "@type": "Offer",
-            "availability": "https://schema.org/InStock",
-            "priceSpecification": {
-                "@type": "PriceSpecification",
-                "priceCurrency": "INR"
-            }
-        },
-        "termsOfService": "Samples collected at our lab in Ambala"
-    }
-    </script>
-
-    <!-- JSON-LD Structured Data - Medical Clinic -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "MedicalClinic",
-        "name": "Maitri Diagnostic Lab",
-        "url": "https://maitridiagnosticlab.in",
-        "telephone": "+918708920805",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Next to DPGC, near MRF SHOWROOM, Baldev Nagar Camp",
-            "addressLocality": "Ambala",
-            "addressRegion": "Haryana",
-            "postalCode": "134007",
-            "addressCountry": "IN"
-        },
-        "hasMap": "https://maps.app.goo.gl/1J6HcofYVNdSdNyz8",
-        "medicalSpecialty": ["Pathology", "Clinical Laboratory Services", "Preventive Health"],
-        "availableService": [
-            {
-                "@type": "MedicalTest",
-                "name": "Full Body Checkup"
-            },
-            {
-                "@type": "MedicalTest",
-                "name": "Preventive Health Screening"
-            },
-            {
-                "@type": "MedicalTest",
-                "name": "Blood Tests"
-            }
-        ]
-    }
-    </script>
-
-    <!-- JSON-LD Structured Data - WebPage -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "Full Body Checkup After 30 in Ambala, Haryana - Doctor Recommended",
-        "description": "Comprehensive guide on full body health checkup for people over 30 in Ambala by Maitri Diagnostic Lab",
-        "url": "https://maitridiagnosticlab.in/full-body-checkup-after-30-ambala-haryana",
-        "mainEntity": {
-            "@type": "MedicalBusiness",
-            "name": "Maitri Diagnostic Lab"
-        },
-        "about": {
-            "@type": "MedicalTest",
-            "name": "Full Body Health Checkup"
-        },
-        "publisher": {
-            "@type": "Organization",
-            "name": "Maitri Diagnostic Lab"
-        }
-    }
-    </script>
-
-    <!-- JSON-LD Structured Data - Article -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Article",
-        "headline": "Full Body Checkup After 30 in Ambala, Haryana - Doctor Recommended",
-        "description": "Complete guide on why full body checkup is essential after 30, what tests are included, and how to book in Ambala",
-        "author": {
-            "@type": "Organization",
-            "name": "Maitri Diagnostic Lab"
-        },
-        "publisher": {
-            "@type": "Organization",
-            "name": "Maitri Diagnostic Lab",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://maitridiagnosticlab.in/images/logo.png"
-            }
-        },
-        "datePublished": "2024-12-30",
-        "dateModified": "2024-12-30",
-        "articleSection": "Health & Wellness",
-        "keywords": "full body checkup, health screening, preventive health, Ambala"
-    }
-    </script>
-
-    <!-- JSON-LD Structured Data - Medical Audience -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "MedicalAudience",
-        "audienceType": "Patient",
-        "healthCondition": {
-            "@type": "MedicalCondition",
-            "name": "Preventive Health Screening"
-        },
-        "requiredMinAge": 30,
-        "geographicArea": {
-            "@type": "AdministrativeArea",
-            "name": "Ambala, Haryana, India"
-        }
-    }
-    </script>
-
-    <!-- JSON-LD Structured Data - Offer Catalog -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "OfferCatalog",
-        "name": "Maitri Diagnostic Lab Health Checkup Packages",
-        "itemListElement": [
-            {
-                "@type": "Offer",
-                "itemOffered": {
-                    "@type": "Service",
-                    "name": "Basic Full Body Checkup Package",
-                    "description": "Essential health screening tests for 30+ age group"
-                }
-            },
-            {
-                "@type": "Offer",
-                "itemOffered": {
-                    "@type": "Service",
-                    "name": "Comprehensive Health Checkup Package",
-                    "description": "Complete health screening with advanced tests"
-                }
-            },
-            {
-                "@type": "Offer",
-                "itemOffered": {
-                    "@type": "Service",
-                    "name": "Premium Health Checkup Package",
-                    "description": "Most comprehensive health checkup with all tests"
-                }
-            }
-        ]
-    }
-    </script>
-
-    <!-- JSON-LD Structured Data - Product (Health Package) -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Product",
-        "name": "Full Body Checkup Package After 30",
-        "description": "Comprehensive health screening package designed for individuals over 30 years",
-        "brand": {
-            "@type": "Brand",
-            "name": "Maitri Diagnostic Lab"
-        },
-        "offers": {
-            "@type": "AggregateOffer",
-            "priceCurrency": "INR",
-            "availability": "https://schema.org/InStock",
-            "url": "https://maitridiagnosticlab.in/appointment-booking"
-        }
-    }
-    </script>
-
-    <!-- JSON-LD Structured Data - How-To -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "HowTo",
-        "name": "How to Book Full Body Checkup at Maitri Diagnostic Lab Ambala",
-        "description": "Step by step guide to book your health checkup in Ambala",
-        "step": [
-            {
-                "@type": "HowToStep",
-                "name": "Choose Your Package",
-                "text": "Select the health checkup package that suits your needs - Basic, Comprehensive, or Premium"
-            },
-            {
-                "@type": "HowToStep",
-                "name": "Book Appointment",
-                "text": "Call +918708920805 or book online at maitridiagnosticlab.in/appointment-booking"
-            },
-            {
-                "@type": "HowToStep",
-                "name": "Visit the Lab",
-                "text": "Visit our lab at Baldev Nagar, Ambala at your scheduled time"
-            },
-            {
-                "@type": "HowToStep",
-                "name": "Get Tested",
-                "text": "Our trained team collects your samples with all necessary equipment"
-            },
-            {
-                "@type": "HowToStep",
-                "name": "Receive Reports",
-                "text": "Get your comprehensive health report via email once ready"
-            }
-        ]
-    }
-    </script>
-
-    <!-- JSON-LD Structured Data - Medical Condition (Preventive) -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "MedicalCondition",
-        "name": "Preventive Health Screening for Age 30+",
-        "possibleComplication": [
-            "Diabetes",
-            "Heart Disease",
-            "Thyroid Disorders",
-            "Vitamin Deficiencies",
-            "Kidney Disease",
-            "Liver Disease"
-        ],
-        "riskFactor": [
-            "Age over 30",
-            "Sedentary lifestyle",
-            "Family history",
-            "Poor diet",
-            "Stress"
         ]
     }
     </script>
@@ -1529,8 +1136,8 @@
                             <div class="col-md-6">
                                 <div class="card bg-light h-100">
                                     <div class="card-body">
-                                        <h5><i class="fas fa-award text-primary me-2"></i> Accreditation</h5>
-                                        <p class="mb-0">Our lab meets the highest quality standards set by the National Accreditation Board for Testing and Calibration Laboratories, ensuring accurate and reliable test results for all patients in Ambala.</p>
+                                        <h5><i class="fas fa-award text-primary me-2"></i> Our Pathologists</h5>
+                                        <p class="mb-0">The pathologists at Maitri Diagnostic Lab are <a href="https://maitridiagnosticlab.in/profile/dr-maitrayee-roy">Dr. Maitrayee Roy</a> and <a href="https://maitridiagnosticlab.in/profile/dr-akshay-bali">Dr. Akshay Bali</a>. Both hold an MD in Pathology.</p>
                                     </div>
                                 </div>
                             </div>

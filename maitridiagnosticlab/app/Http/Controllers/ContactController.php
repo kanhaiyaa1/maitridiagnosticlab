@@ -11,6 +11,20 @@ class ContactController extends Controller
 {
     public function submit(Request $request)
     {
+        // Honeypot: a hidden field real visitors never fill in. If it has a value, silently drop the submission.
+        if ($request->filled('website')) {
+            return redirect()->back()->with([
+                'message' => 'Success',
+                'message_type' => 'success'
+            ]);
+        }
+
+        $request->validate([
+            'name' => 'required|string|max:255',
+            'email' => 'required|email|max:255',
+            'phone' => 'required|string|max:20',
+        ]);
+
         try {
             Log::info('Contact form submitted', [
                 'name' => $request->name,

@@ -1,8 +1,9 @@
 @extends('maitridiagnosticlab/layout')
+@section('breadcrumbs','services=Services;services.hematology=Hematology')
 
 
 @section('title','Hematology Laboratory Tests | Maitri Diagnostic Lab')
-@section('meta_description','Comprehensive hematology laboratory tests in Ambala using advanced hematoanalyzers. Blood testing and analysis by certified pathologists at Maitri Diagnostic Lab.')
+@section('meta_description','Comprehensive hematology laboratory tests in Ambala using advanced hematoanalyzers. Blood testing and analysis by experienced pathologists at Maitri Diagnostic Lab.')
 @section('og_image', asset('maitridiagnosticlab/wp-content/uploads/2015/10/Hematology.jpg'))
 
 

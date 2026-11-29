@@ -1,4 +1,5 @@
 @extends('maitridiagnosticlab/layout')
+@section('breadcrumbs','privacy-policy=Privacy Policy')
 
 @section('title', 'Privacy Policy | Maitri Diagnostic Lab, Ambala')
 

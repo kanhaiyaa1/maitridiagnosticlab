@@ -1,4 +1,5 @@
 @extends('maitridiagnosticlab/layout')
+@section('breadcrumbs','test-list=Test List')
 
 
 @section('title','Blood Test List in Ambala | Complete Diagnostic Test List – Maitri Diagnostic Lab')
@@ -7,6 +8,16 @@
 
 
 @section('main')
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Blood Test List in Ambala | Complete Diagnostic Test List – Maitri Diagnostic Lab",
+    "url": "https://maitridiagnosticlab.in/test-list",
+    "about": { "@id": "https://maitridiagnosticlab.in/#organization" }
+}
+</script>
 
 
 <div class="head_panel skincolored_section ">
@@ -369,7 +380,7 @@ Maitri Diagnostic Lab in Ambala offers a comprehensive range of blood tests, pat
 </tr>
 <tr>
 <td width="101">HbA1c</td>
-<td width="216">HbA1c</td>
+<td width="216"><a href="{{ route('hba1c-test-ambala-haryana') }}">HbA1c</a></td>
 <td width="199">Blood (in EDTA anticoagulant)</td>
 </tr>
 <tr>
@@ -420,7 +431,7 @@ Maitri Diagnostic Lab in Ambala offers a comprehensive range of blood tests, pat
 </tr>
 <tr>
 <td width="101">RFT</td>
-<td width="216">Complete Renal function tests</td>
+<td width="216"><a href="{{ route('kidney-function-test-kft-ambala-haryana') }}">Complete Renal function tests (KFT)</a></td>
 <td width="199">Serum</td>
 </tr>
 <tr>
@@ -464,7 +475,7 @@ Maitri Diagnostic Lab in Ambala offers a comprehensive range of blood tests, pat
 </tr>
 <tr>
 <td width="101">Lipid profile</td>
-<td width="216">Complete lipid profile (including HDL, LDL &amp; VLDL)</td>
+<td width="216"><a href="{{ route('lipid-profile-test-ambala-haryana') }}">Complete lipid profile (including HDL, LDL &amp; VLDL)</a></td>
 <td width="199">Serum</td>
 </tr>
 <tr>
@@ -661,12 +672,12 @@ Maitri Diagnostic Lab in Ambala offers a comprehensive range of blood tests, pat
 <tbody>
 <tr>
 <td width="101">Vit D</td>
-<td width="216">Vitamin D</td>
+<td width="216"><a href="{{ route('vitamin-d-test-ambala-haryana') }}">Vitamin D</a></td>
 <td width="199">Serum</td>
 </tr>
 <tr>
 <td width="101">Vit B12</td>
-<td width="216">Vitamin B12</td>
+<td width="216"><a href="{{ route('vitamin-b12-test-ambala-haryana') }}">Vitamin B12</a></td>
 <td width="199">Serum</td>
 </tr>
 <tr>

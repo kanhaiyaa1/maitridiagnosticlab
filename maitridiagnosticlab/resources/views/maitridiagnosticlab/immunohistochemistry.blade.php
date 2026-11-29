@@ -1,4 +1,5 @@
 @extends('maitridiagnosticlab/layout')
+@section('breadcrumbs','services=Services;services.immunohistochemistry=Immunohistochemistry')
 
 
 @section('title','Immunohistochemistry Laboratory Tests | Maitri Diagnostic Lab')

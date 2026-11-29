@@ -57,6 +57,12 @@ Route::get('lft-test-ambala-haryana', function () { return view('maitridiagnosti
 Route::get('pathology-services-ambala', function () { return view('maitridiagnosticlab.pathology-services-ambala'); })->name('pathology-services-ambala');
 Route::get('complete-blood-count-cbc-test-guide', function () { return view('maitridiagnosticlab.complete-blood-count-cbc-test-guide'); })->name('complete-blood-count-cbc-test-guide');
 
+Route::get('vitamin-d-test-ambala-haryana', function () { return view('maitridiagnosticlab.vitamin-d-test-ambala-haryana'); })->name('vitamin-d-test-ambala-haryana');
+Route::get('vitamin-b12-test-ambala-haryana', function () { return view('maitridiagnosticlab.vitamin-b12-test-ambala-haryana'); })->name('vitamin-b12-test-ambala-haryana');
+Route::get('hba1c-test-ambala-haryana', function () { return view('maitridiagnosticlab.hba1c-test-ambala-haryana'); })->name('hba1c-test-ambala-haryana');
+Route::get('lipid-profile-test-ambala-haryana', function () { return view('maitridiagnosticlab.lipid-profile-test-ambala-haryana'); })->name('lipid-profile-test-ambala-haryana');
+Route::get('kidney-function-test-kft-ambala-haryana', function () { return view('maitridiagnosticlab.kidney-function-test-kft-ambala-haryana'); })->name('kidney-function-test-kft-ambala-haryana');
+
 Route::get('privacy-policy', function () { return view('maitridiagnosticlab.privacy-policy'); })->name('privacy-policy');
 Route::get('terms-and-conditions', function () { return view('maitridiagnosticlab.terms-and-conditions'); })->name('terms-and-conditions');
 

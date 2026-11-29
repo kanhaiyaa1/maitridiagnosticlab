@@ -1,4 +1,5 @@
 @extends('maitridiagnosticlab/layout')
+@section('breadcrumbs','services=Services;services.infectious-disease-serology=Infectious Disease Serology')
 
 
 @section('title','Infectious Disease Serology Laboratory Tests | Maitri Diagnostic Lab')

@@ -1,4 +1,5 @@
 @extends('maitridiagnosticlab/layout')
+@section('breadcrumbs','personalized-health-check=Personalized Health Check')
 
 
 @section('title','Personalized Health Check Packages - Maitri Diagnostic Lab, Ambala')

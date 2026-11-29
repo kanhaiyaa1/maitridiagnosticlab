@@ -1,4 +1,5 @@
 @extends('maitridiagnosticlab/layout')
+@section('breadcrumbs','faq=FAQ')
 
 
 @section('title','Diagnostic Lab FAQs in Ambala | Blood Tests, Reports & Pricing')
@@ -6,39 +7,7 @@
 
 @section('main')
 
-<!-- FAQ Schema -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Where is Maitri Diagnostic Lab located in Ambala?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Maitri Diagnostic Lab is located next to DPGC, near MRF Showroom, Baldev Nagar Camp, Ram Nagar, Ambala. Samples are collected at the lab; you can book a convenient slot via appointment booking."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long does it take to get blood test reports in Ambala?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most routine blood test reports are available on the same day or within 24 hours. Specialized tests may take longer depending on the investigation."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do blood tests require fasting?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Some blood tests require fasting, while others do not. Patients are advised to follow their doctor's instructions or contact the lab before sample collection."
-      }
-    }
-  ]
-}
-</script>
+<!-- FAQ Schema: one FAQPage covering every visible Q&A toggle on this page -->
 
 
 <div class="head_panel skincolored_section ">
@@ -110,8 +79,8 @@
 </div>
 
 <div id="1447064341323-f6ee47d8-32bf" class="vc_toggle vc_toggle_default vc_toggle_color_default  vc_toggle_size_md">
-	<div class="vc_toggle_title"><h4>Which is the best diagnostic lab in Ambala?</h4><i class="vc_toggle_icon"></i></div>
-	<div class="vc_toggle_content"><p><a href="https://maitridiagnosticlab.in/diagnostic-lab-ambala-haryana">Maitri Diagnostic</a> is a pathology laboratory in Ambala City, Haryana, India promising not just state-of-the-art equipments but more importantly involvement of very passionate and extensively trained Pathologists duo in every step of lab operations.</p>
+	<div class="vc_toggle_title"><h4>How do I choose a diagnostic lab in Ambala?</h4><i class="vc_toggle_icon"></i></div>
+	<div class="vc_toggle_content"><p>When choosing a diagnostic lab in Ambala, it helps to know whether pathologists are directly involved in reviewing samples, not only lab technicians. At <a href="https://maitridiagnosticlab.in/diagnostic-lab-ambala-haryana">Maitri Diagnostic Lab</a>, both pathologists are involved in lab operations, and samples are collected and processed at our lab in Baldev Nagar, Ambala.</p>
 </div>
 </div>
 <div id="1447064412741-3e356338-032d" class="vc_toggle vc_toggle_default vc_toggle_color_default  vc_toggle_size_md">
@@ -264,26 +233,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which is the best diagnostic lab in Ambala?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Maitri Diagnostic Lab is a trusted diagnostic and pathology laboratory in Ambala offering accurate blood tests, pathology services, and patient-focused care."
-      }
-    },
-    {
-      "@type": "Question",
       "name": "Where is Maitri Diagnostic Lab located in Ambala?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Maitri Diagnostic Lab is located next to DPGC, near MRF Showroom, Baldev Nagar Camp, Ram Nagar, Ambala. Samples are collected at the lab; book a convenient slot via appointment booking."
+        "text": "Maitri Diagnostic Lab is located next to DPGC, near MRF Showroom, Baldev Nagar Camp, Ram Nagar, Ambala. Samples for blood tests are collected at the lab; book a convenient slot via appointment booking."
       }
     },
     {
       "@type": "Question",
-      "name": "How long does it take to get blood test reports?",
+      "name": "How long does it take to get blood test reports in Ambala?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most routine blood test reports are available within 24 hours, while specialized tests may take additional time."
+        "text": "Most routine blood test reports are available on the same day or within 24 hours. Specialized tests may take longer depending on the investigation."
       }
     },
     {
@@ -291,7 +252,103 @@
       "name": "Do blood tests require fasting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Some blood tests require fasting, while others do not. Patients should follow medical advice or contact the lab for guidance."
+        "text": "Some blood tests require fasting, while others do not. Patients are advised to follow their doctor's instructions or contact the lab before sample collection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I choose a diagnostic lab in Ambala?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When choosing a diagnostic lab in Ambala, it helps to know whether pathologists are directly involved in reviewing samples, not only lab technicians. At Maitri Diagnostic Lab, both pathologists are involved in lab operations, and samples are collected and processed at our lab in Baldev Nagar, Ambala."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is Maitri Diagnostic Lab located in Ambala?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Maitri Diagnostic Lab is situated in Bali Clinic, Baldev Nagar, Ambala City, Ambala, Haryana. In this modern time, best way to reach Maitri Diagnostic Lab is by reaching through google map direction."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What types of blood tests and pathology services are available in Ambala?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We offer comprehensive services including Hematology, Clinical Chemistry, Histopathology, Cytopathology, Immunohistochemistry, Immunofluorescence, Hormones & Cancer Markers, Clinical Pathology, and Infectious Disease Serology. Please see our Test List page for details."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is histopathology and when is it required?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Histopathology is the speciality that deals with microscopic evaluation of tissues by trained and experienced pathologists for definitive diagnosis of disease."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a biopsy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A biopsy is a sample of tissue. For certain suspected diseases and conditions, doctors will remove a small sample of tissue for analysis by a pathologist. This tissue is typically treated using special stains and/or other chemicals so it can be examined under a microscope and/or using molecular and other tests to learn more about the biology of the tissue. Biopsies are the single most important way to diagnose certain diseases, such as cancer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use Maitri Diagnostic Lab's services to request a second opinion?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We encourage you to consult us for a second opinion, which is useful for making a final accurate diagnosis. To request a second opinion, visit our Book an appointment page or contact us."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I send you my slides?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When you contact us, we will provide you with information about sending us your slides via messenger (if local) or by express mail service."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "If I send you my slides for a second opinion, will I get them back?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We return all slides to the hospital or person who sent them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens after I get my test results?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your doctor will use the information from our analysis, along with the results of other tests you may have had, to choose the most appropriate treatment for you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much will my test cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends upon your test. We offer competitive pricing for blood tests, thyroid tests, and full body checkup packages. For more details, visit our Price list page."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are my results kept private?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We maintain rigorous levels of confidentiality and all your medical information is protected according to current laws on privacy and the protection of personal information."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do we have to come empty stomach for tests?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many tests require fasting and because of this some patients may be in a fragile state, especially children and older people. Don't exert yourself unduly until you have had a proper meal. After blood has been collected and gauze has been applied to the puncture site, avoid bending your arm or lifting anything heavy with the arm, including bags or handbags, until you feel better."
       }
     }
   ]

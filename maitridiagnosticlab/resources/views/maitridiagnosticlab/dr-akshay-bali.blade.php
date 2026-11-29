@@ -1,4 +1,5 @@
 @extends('maitridiagnosticlab/layout')
+@section('breadcrumbs','doctors=Doctors;profile.dr-akshay-bali=Dr. Akshay Bali')
 
 
 @section('title','Dr. Akshay Bali - Maitri')
@@ -14,6 +15,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Physician",
+  "@id": "https://maitridiagnosticlab.in/profile/dr-akshay-bali#physician",
   "name": "Dr. Akshay Bali",
   "jobTitle": "MD (Pathology)",
   "medicalSpecialty": "Pathology",
@@ -21,7 +23,12 @@
     "@id": "https://maitridiagnosticlab.in/#organization"
   },
   "url": "https://maitridiagnosticlab.in/profile/dr-akshay-bali",
-  "image": "{{ asset('maitridiagnosticlab/wp-content/uploads/2015/11/Dr.-Akshay.jpg') }}"
+  "image": "{{ asset('maitridiagnosticlab/wp-content/uploads/2015/11/Dr.-Akshay.jpg') }}",
+  "sameAs": [
+    "https://twitter.com/maitriambala",
+    "https://www.facebook.com/maitrilab/",
+    "https://www.instagram.com/maitrilab/"
+  ]
 }
 </script>
 

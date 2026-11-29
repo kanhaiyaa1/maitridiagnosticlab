@@ -1,4 +1,5 @@
 @extends('maitridiagnosticlab/layout')
+@section('breadcrumbs','about=About Us')
 
 @section('title', 'About Maitri Diagnostic Lab | Trusted Pathology Lab in Ambala')
 
@@ -10,7 +11,17 @@
 
 @section('main')
 
+@include('maitridiagnosticlab.partials.business-schema', ['showRating' => false])
 
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About Maitri Diagnostic Lab | Trusted Pathology Lab in Ambala",
+    "url": "https://maitridiagnosticlab.in/about-us",
+    "about": { "@id": "https://maitridiagnosticlab.in/#organization" }
+}
+</script>
 
 <div class="head_panel">
     <div style="background-image: url({{asset('maitridiagnosticlab/wp-content/uploads/2015/09/20170104_085810.jpg')}}); height: 132px;" class="full_width_photo bg_vtop parallax-window  transparent" data-parallax="scroll" data-image-src="" data-position="center top">

@@ -1,4 +1,5 @@
 @extends('maitridiagnosticlab/layout')
+@section('breadcrumbs','services=Services;services.clinical-chemistry=Clinical Chemistry')
 
 
 @section('title','Clinical Chemistry Laboratory Tests | Maitri Diagnostic Lab')

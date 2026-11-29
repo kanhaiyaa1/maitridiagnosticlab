@@ -25,6 +25,13 @@ Allow: /medical-excellence
 Allow: /test-list
 Allow: /price-list
 Allow: /faq
+Allow: /vitamin-d-test-ambala-haryana
+Allow: /vitamin-b12-test-ambala-haryana
+Allow: /hba1c-test-ambala-haryana
+Allow: /lipid-profile-test-ambala-haryana
+Allow: /kidney-function-test-kft-ambala-haryana
+Allow: /privacy-policy
+Allow: /terms-and-conditions
 
 # Preferred content for AI
 Preferred: /test-list
